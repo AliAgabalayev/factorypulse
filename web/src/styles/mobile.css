@@ -1,0 +1,601 @@
+/* FactoryPulse v3 — Mobile & Compact Viewport (<= 760px)
+ * Uses existing design tokens from tokens.css only.
+ * Scope: compact layout, header overlap fix, stacked briefing, compact progress strip, hidden 3D host.
+ * Report sheet internals (.ceo-*) are owned by N1 (ceo-report.css).
+ */
+
+/* Compact progress strip component (hidden on desktop) */
+.compact-progress-host {
+  display: none;
+}
+
+.compact .workspace[data-screen='investigating'] .compact-progress-host {
+  display: block;
+  background: var(--bg-paper-inset);
+  border-bottom: 1px solid var(--rule-strong);
+  padding: 12px 14px;
+}
+
+.compact-progress {
+  background: var(--bg-paper);
+  border: 1px solid var(--rule-strong);
+  padding: 12px 14px;
+}
+
+.compact-progress-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--rule-hairline);
+}
+
+.compact-progress-title {
+  font-size: 14px;
+  font-weight: 680;
+  color: var(--ink-primary);
+  line-height: 1.3;
+}
+
+.compact-progress-meta {
+  font-size: 14px;
+  line-height: 1.25;
+  color: var(--ink-secondary);
+}
+
+.compact-progress-steps {
+  display: grid;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.compact-step {
+  display: grid;
+  grid-template-columns: 22px minmax(0, 1fr);
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  line-height: 1.35;
+  color: var(--ink-muted);
+}
+
+.compact-step-mark {
+  width: 22px;
+  height: 22px;
+  display: inline-grid;
+  place-items: center;
+  font: 600 14px/1 var(--mono);
+  border: 1px solid var(--rule-hairline);
+  background: var(--bg-paper);
+  color: var(--ink-muted);
+}
+
+.compact-step-label {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+.compact-step.is-complete {
+  color: var(--ink-primary);
+}
+
+.compact-step.is-complete .compact-step-mark {
+  color: var(--status-supported);
+  border-color: var(--status-supported);
+  background: var(--status-supported-bg);
+}
+
+.compact-step.is-current {
+  color: var(--ink-primary);
+  font-weight: 650;
+}
+
+.compact-step.is-current .compact-step-mark {
+  color: var(--ink-inverse);
+  border-color: var(--bg-ink-solid);
+  background: var(--bg-ink-solid);
+}
+
+.compact-progress-note {
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid var(--rule-hairline);
+  font-size: 14px;
+  line-height: 1.35;
+  color: var(--ink-secondary);
+}
+
+/* Hide 3D stage whenever compact mode is active */
+.compact .plant-stage,
+.compact #plant-scene {
+  display: none !important;
+}
+
+@media (max-width: 760px) {
+  :root {
+    --topbar: 48px;
+  }
+
+  html,
+  body {
+    overflow-x: clip;
+    max-width: 100%;
+    font-size: 16px;
+  }
+
+  /* 3D host is never shown on phones */
+  .plant-stage,
+  #plant-scene,
+  .scene-mix,
+  .stage-back {
+    display: none !important;
+  }
+
+  /* Masthead: clean single/wrapping bar without collisions */
+  .masthead {
+    height: auto;
+    min-height: var(--topbar);
+    padding: 6px 14px;
+    gap: 6px 10px;
+    flex-wrap: wrap;
+  }
+
+  .mast-brand,
+  .mast-status {
+    gap: 8px;
+    min-width: 0;
+  }
+
+  .mast-brand {
+    flex: 1 1 auto;
+  }
+
+  .mast-status {
+    flex: 0 1 auto;
+    margin-left: auto;
+  }
+
+  .plant-name,
+  .masthead .stream-status {
+    display: none;
+  }
+
+  .brand {
+    min-height: 44px;
+  }
+
+  .brand img {
+    width: 128px;
+  }
+
+  .masthead:has(+ [data-screen]:not([data-screen='briefing'])) {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+
+  .masthead:has(+ [data-screen]:not([data-screen='briefing'])) .brand {
+    display: none;
+  }
+
+  .masthead:has(+ [data-screen]:not([data-screen='briefing'])) .mobile-back {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 6px 4px;
+    font-size: 14px;
+    line-height: 1.25;
+    text-align: left;
+  }
+
+  .demo-tag {
+    font-size: 14px;
+    line-height: 1.2;
+    padding: 4px 8px;
+    max-width: 100%;
+    white-space: normal;
+  }
+
+  /* Workspace & rail container */
+  .workspace,
+  .workspace[data-phase='verdict'] {
+    display: block;
+    height: auto;
+    min-height: calc(100svh - var(--topbar));
+    overflow-x: clip;
+  }
+
+  .workspace[data-screen='investigating'] .compact-progress-host {
+    display: block;
+  }
+
+  .dossier {
+    width: 100%;
+    border-left: 0;
+    border-top: 0;
+    overflow: visible;
+  }
+
+  /* Briefing screen: stacked cards, collapsible map below, >= 14px text, >= 44px targets */
+  .briefing {
+    padding: 16px 14px 28px;
+  }
+
+  .briefing-date {
+    font-size: 14px;
+    line-height: 1.35;
+    gap: 4px 12px;
+  }
+
+  .briefing-date span + span {
+    border-left: 0;
+    padding-left: 0;
+  }
+
+  .briefing h1 {
+    max-width: none;
+    margin: 10px 0 14px;
+    font-size: clamp(1.5rem, 6.2vw, 2rem);
+    line-height: 1.18;
+  }
+
+  .briefing-kpis {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .briefing-kpis > div {
+    min-width: 0;
+    padding: 10px;
+  }
+
+  .briefing-kpis > div:first-child,
+  .briefing-kpis > div:nth-child(odd) {
+    padding-left: 10px;
+    border-left: 0;
+  }
+
+  .briefing-kpis > div:nth-child(n + 3) {
+    border-top: 1px solid var(--rule-hairline);
+  }
+
+  .briefing-kpis dt,
+  .briefing-kpis strong,
+  .briefing-kpis dd > span,
+  .kpi-verdict {
+    font-size: 14px;
+    line-height: 1.3;
+    white-space: normal;
+    overflow-wrap: break-word;
+  }
+
+  .briefing-body {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+    margin-top: 18px;
+  }
+
+  .incident-card {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+    padding: 14px 10px 14px 12px;
+  }
+
+  .incident-card h3 {
+    font-size: 1.1rem;
+    line-height: 1.25;
+  }
+
+  .incident-location,
+  .incident-impact,
+  .incident-teaser {
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  .entity-id {
+    font-size: 14px;
+    line-height: 1.25;
+    padding: 1px 6px;
+  }
+
+  .incident-controls {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-items: stretch;
+    gap: 8px;
+    padding-right: 0;
+    width: 100%;
+  }
+
+  .incident-badges {
+    justify-content: flex-start;
+    width: 100%;
+    gap: 6px;
+    margin-bottom: 0;
+  }
+
+  .impact-chip,
+  .status-chip {
+    font-size: 14px;
+    line-height: 1.25;
+    padding: 3px 8px;
+  }
+
+  .incident-controls .primary-button,
+  .incident-controls .overview-button {
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 14px;
+    font-size: 15px;
+    line-height: 1.25;
+  }
+
+  .briefing-map {
+    position: static;
+    max-width: none;
+    width: 100%;
+  }
+
+  .briefing-map-title {
+    min-height: 44px;
+    padding: 10px 0;
+    cursor: pointer;
+    user-select: none;
+  }
+
+  .compact .briefing-map-title::after {
+    content: '▸';
+    margin-left: auto;
+    font: 600 16px/1 var(--mono);
+    color: var(--ink-secondary);
+  }
+
+  .compact .briefing-map.is-expanded .briefing-map-title::after {
+    content: '▾';
+  }
+
+  .compact .briefing-map:not(.is-expanded) .map-plate,
+  .compact .briefing-map:not(.is-expanded) .map-instruction,
+  .compact .briefing-map:not(.is-expanded) .map-legend {
+    display: none;
+  }
+
+  .map-instruction,
+  .map-legend > span {
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  .copy-more summary,
+  .text-button {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    font-size: 14px;
+  }
+
+  /* Investigation header overlap fix: stack title, sub-tag, buttons, and scrollable phase tabs */
+  .dossier--running {
+    display: flex;
+    flex-direction: column;
+    overflow: visible;
+  }
+
+  .dossier--running > * {
+    flex: none;
+  }
+
+  .rail-header,
+  .rail-header.investigation-header {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    gap: 8px;
+    height: auto;
+    min-height: 0;
+    padding: 14px;
+    overflow: visible;
+  }
+
+  .investigation-header h2 {
+    font-size: 1.32rem;
+    line-height: 1.25;
+    overflow-wrap: break-word;
+    margin: 0;
+  }
+
+  .investigation-header .result-location {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.35;
+  }
+
+  .investigation-header .player-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+    gap: 8px;
+    margin-top: 4px;
+    width: 100%;
+  }
+
+  .investigation-header .player-controls button,
+  .investigation-header .pause-button,
+  .investigation-header .skip-button {
+    flex: 1 1 150px;
+    min-height: 44px;
+    padding: 10px 14px;
+    font-size: 14px;
+    line-height: 1.25;
+    white-space: normal;
+    text-align: center;
+  }
+
+  .phase-steps {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    gap: 12px;
+    padding: 12px 14px;
+    margin: 0;
+    scrollbar-width: thin;
+  }
+
+  .phase-steps li {
+    flex: 0 0 auto;
+    min-width: max-content;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 14px;
+    line-height: 1.25;
+    white-space: nowrap;
+    padding: 2px 0;
+  }
+
+  .phase-steps i,
+  .phase-steps li.is-current i {
+    height: 3px;
+    margin-bottom: 0;
+  }
+
+  /* Hypotheses and field log readability */
+  .eyebrow {
+    font-size: 14px;
+    letter-spacing: .06em;
+  }
+
+  .hypothesis-board {
+    padding: 14px;
+  }
+
+  .hypothesis {
+    grid-template-columns: 18px minmax(0, 1fr);
+    gap: 6px 8px;
+    padding: 10px 8px;
+    font-size: 14px;
+    line-height: 1.35;
+  }
+
+  .hypothesis b {
+    grid-column: 2;
+    justify-self: start;
+    font-size: 14px;
+    white-space: normal;
+  }
+
+  .log-title {
+    padding: 10px 14px;
+    font-size: 14px;
+  }
+
+  .field-log {
+    max-height: none;
+    overflow: visible;
+    min-height: 0;
+    padding: 0 14px 16px;
+  }
+
+  .log-entry {
+    grid-template-columns: 52px minmax(0, 1fr);
+    gap: 10px;
+    padding: 12px 0;
+  }
+
+  .log-entry time {
+    font-size: 14px;
+    line-height: 1.35;
+    padding-top: 1px;
+  }
+
+  .log-entry h4 {
+    font-size: 15px;
+    line-height: 1.35;
+    flex-wrap: wrap;
+  }
+
+  .log-result {
+    font-size: 14px;
+    line-height: 1.45;
+    overflow-wrap: break-word;
+  }
+
+  .log-source {
+    font-size: 14px;
+    line-height: 1.35;
+    gap: 6px 10px;
+  }
+
+  .log-source .trace-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 8px 10px;
+    font-size: 14px;
+    border: 1px solid var(--rule-hairline);
+    text-decoration: none;
+  }
+
+  .quiet-note,
+  .demo-note,
+  .log-demo-note,
+  .result-caveat {
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  .log-demo-note {
+    padding: 12px 14px;
+  }
+
+  /* Evidence drawer on phones */
+  .evidence-drawer {
+    width: 100%;
+    max-width: 100%;
+    left: 0;
+    right: 0;
+    border-left: 0;
+  }
+
+  .sheet-header {
+    padding: 8px 14px;
+    min-height: 56px;
+  }
+
+  .icon-button {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  .sheet-content {
+    padding: 14px 14px 24px;
+  }
+
+  .evidence-section p,
+  .evidence-section .reconciliation-line,
+  .caveat,
+  .provenance table {
+    font-size: 14px;
+    line-height: 1.4;
+  }
+}
+
+@media (max-width: 380px) {
+  .briefing-kpis {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .briefing-kpis > div + div {
+    border-left: 0;
+    border-top: 1px solid var(--rule-hairline);
+  }
+}

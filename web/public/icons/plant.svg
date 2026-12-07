@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter">
+  <!-- Sawtooth north-light industrial plant elevation -->
+  <path d="M2.5 20V10L8.5 6.5V10L14.5 6.5V10L21.5 6.5V20H2.5Z"/>
+  <!-- Chimney / exhaust stack datum -->
+  <path d="M18 8.2V4H20.5V7"/>
+  <!-- Bay windows & L1-L3 floor datum line -->
+  <path d="M5.5 14H8.5M11 14H14M16.5 14H19" stroke-width="1.2"/>
+  <path d="M5.5 20V17H8.5V20" stroke-width="1.2"/>
+</svg>

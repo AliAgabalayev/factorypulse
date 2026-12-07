@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter">
+  <!-- Calibrated inspection plate with corner datum ticks -->
+  <rect x="4" y="4" width="16" height="16"/>
+  <path d="M12 2V4M12 20V22M2 12H4M20 12H22" stroke-width="1.2"/>
+  <!-- Deterministic verification checkmark -->
+  <path d="M8 12.4L10.8 15.2L16.2 9.4"/>
+</svg>

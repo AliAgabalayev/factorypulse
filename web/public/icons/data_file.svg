@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter">
+  <!-- Folded-corner technical CSV/data sheet -->
+  <path d="M5 3H14.5L19 7.5V21H5V3Z"/>
+  <path d="M14.5 3V7.5H19" stroke-width="1.2"/>
+  <!-- Tabular data columns & numeric ticks -->
+  <path d="M8 11.5H16M8 14.75H16M8 18H13.5" stroke-width="1.2"/>
+  <path d="M11.5 10V19" stroke-width="1" opacity="0.65"/>
+</svg>

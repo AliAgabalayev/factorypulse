@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter">
+  <!-- CNC machining centre enclosure + heavy cast plinth -->
+  <rect x="2.5" y="4" width="19" height="14.5"/>
+  <path d="M2.5 18.5H21.5M4.5 21H19.5M4.5 18.5V21M19.5 18.5V21"/>
+  <!-- Guard window & right control panel -->
+  <rect x="5" y="6.5" width="10.5" height="9.5" stroke-width="1.2"/>
+  <path d="M18 7.5H19.5M18 10H19.5M18 12.5H19.5" stroke-width="1.2"/>
+  <!-- Vertical spindle & cutting tool above valve workpiece -->
+  <path d="M10.25 6.5V10.5M8.75 10.5H11.75M10.25 10.5V12.8" stroke-width="1.2"/>
+  <rect x="7.5" y="13.5" width="5.5" height="2.5" stroke-width="1.1"/>
+</svg>

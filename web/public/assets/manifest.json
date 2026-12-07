@@ -1,0 +1,144 @@
+{
+  "assets": {
+    "cnc_centre": {
+      "file": "cnc_centre.glb",
+      "footprint": [
+        4.799,
+        2.43
+      ],
+      "height": 3.217,
+      "anchor": "base-center",
+      "y_up": true
+    },
+    "hydro_test_rig": {
+      "file": "hydro_test_rig.glb",
+      "footprint": [
+        2.768,
+        1.47
+      ],
+      "height": 2.294,
+      "anchor": "base-center",
+      "y_up": true
+    },
+    "assembly_cell": {
+      "file": "assembly_cell.glb",
+      "footprint": [
+        2.78,
+        1.09
+      ],
+      "height": 2.319,
+      "anchor": "base-center",
+      "y_up": true
+    },
+    "powder_coat_line": {
+      "file": "powder_coat_line.glb",
+      "footprint": [
+        8.889,
+        2.866
+      ],
+      "height": 3.303,
+      "anchor": "base-center",
+      "y_up": true
+    },
+    "pack_station": {
+      "file": "pack_station.glb",
+      "footprint": [
+        5.244,
+        1.486
+      ],
+      "height": 2.156,
+      "anchor": "base-center",
+      "y_up": true
+    },
+    "wip_rack": {
+      "file": "wip_rack.glb",
+      "footprint": [
+        2.256,
+        0.874
+      ],
+      "height": 1.796,
+      "anchor": "base-center",
+      "y_up": true
+    },
+    "cure_rack": {
+      "file": "cure_rack.glb",
+      "footprint": [
+        1.925,
+        1.024
+      ],
+      "height": 1.997,
+      "anchor": "base-center",
+      "y_up": true
+    },
+    "conveyor": {
+      "file": "conveyor.glb",
+      "footprint": [
+        4.0,
+        1.166
+      ],
+      "height": 1.035,
+      "anchor": "base-center",
+      "y_up": true
+    },
+    "raw_stock": {
+      "file": "raw_stock.glb",
+      "footprint": [
+        4.127,
+        1.36
+      ],
+      "height": 2.05,
+      "anchor": "base-center",
+      "y_up": true
+    },
+    "seal_kit_store": {
+      "file": "seal_kit_store.glb",
+      "footprint": [
+        2.047,
+        0.78
+      ],
+      "height": 2.106,
+      "anchor": "base-center",
+      "y_up": true
+    },
+    "shipping_dock": {
+      "file": "shipping_dock.glb",
+      "footprint": [
+        3.72,
+        2.86
+      ],
+      "height": 3.375,
+      "anchor": "base-center",
+      "y_up": true
+    },
+    "pallet": {
+      "file": "pallet.glb",
+      "footprint": [
+        1.2,
+        0.8
+      ],
+      "height": 0.162,
+      "anchor": "base-center",
+      "y_up": true
+    },
+    "forklift": {
+      "file": "forklift.glb",
+      "footprint": [
+        1.405,
+        3.33
+      ],
+      "height": 2.374,
+      "anchor": "base-center",
+      "y_up": true
+    },
+    "building_shell": {
+      "file": "building_shell.glb",
+      "footprint": [
+        49.359,
+        18.298
+      ],
+      "height": 3.827,
+      "anchor": "base-center",
+      "y_up": true
+    }
+  }
+}

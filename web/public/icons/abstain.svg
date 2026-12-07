@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter">
+  <!-- Abstain / insufficient evidence: dashed boundary + calibrated question mark -->
+  <rect x="4" y="4" width="16" height="16" stroke-dasharray="3 2.2"/>
+  <path d="M9.6 9.4C9.6 8.1 10.6 7.3 12 7.3C13.4 7.3 14.4 8.1 14.4 9.3C14.4 10.5 13.4 11.1 12.2 11.7L12 11.8V13.6" stroke-linecap="butt"/>
+  <rect x="11.2" y="15.7" width="1.6" height="1.6" fill="currentColor" stroke="none"/>
+</svg>

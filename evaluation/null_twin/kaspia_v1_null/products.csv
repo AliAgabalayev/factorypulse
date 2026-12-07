@@ -1,0 +1,8 @@
+sku_id,line_id,description,product_family,pressure_rating_bar
+VB-STD,L1,"valve body DN50, cast brass, machined",valve_body,16
+VB-MED,L1,"flanged valve body DN80, carbon steel, machined",valve_body,40
+VB-HPX,L1,"high-pressure valve body DN50, alloy forging, machined",valve_body,250
+AS-STD,L2,"ball valve assembly DN50, pressure tested",valve_assembly,16
+AS-HPX,L2,"high-pressure ball valve assembly DN50, pressure tested",valve_assembly,160
+PK-STD,L3,"powder-coated valve, standard packing",finished_valve,16
+PK-EXP,L3,"powder-coated valve, export packing",finished_valve,40

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter">
+  <!-- Forensic evidence dossier card with spine tab & anchor link -->
+  <rect x="3.5" y="4.5" width="17" height="15"/>
+  <path d="M7.5 4.5V19.5" stroke-width="1.2"/>
+  <path d="M10.5 8.5H17.5M10.5 12H17.5M10.5 15.5H15" stroke-width="1.2"/>
+  <!-- Reference pin dot in binding margin -->
+  <circle cx="5.5" cy="8.5" r="0.9" fill="currentColor" stroke="none"/>
+  <circle cx="5.5" cy="15.5" r="0.9" fill="currentColor" stroke="none"/>
+</svg>

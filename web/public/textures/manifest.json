@@ -1,0 +1,438 @@
+{
+  "concrete_albedo": {
+    "file": "concrete_albedo.jpg",
+    "type": "albedo",
+    "repeat": [
+      4,
+      4
+    ],
+    "use": "Warm poured floor slab. Use a white material tint to retain the base color.",
+    "colorSpace": "srgb",
+    "tileMeters": [
+      6,
+      6
+    ],
+    "wrap": [
+      "repeat",
+      "repeat"
+    ]
+  },
+  "concrete_roughness": {
+    "file": "concrete_roughness.png",
+    "type": "roughness",
+    "repeat": [
+      4,
+      4
+    ],
+    "use": "Match the albedo UVs. Set the scalar roughness to 1 so the map targets 0.88.",
+    "colorSpace": "linear",
+    "tileMeters": [
+      6,
+      6
+    ],
+    "wrap": [
+      "repeat",
+      "repeat"
+    ]
+  },
+  "concrete_normal": {
+    "file": "concrete_normal.png",
+    "type": "normal",
+    "repeat": [
+      4,
+      4
+    ],
+    "use": "Match the albedo UVs. Tangent-space OpenGL +Y. Start with normalScale of 0.45.",
+    "colorSpace": "linear",
+    "tileMeters": [
+      6,
+      6
+    ],
+    "wrap": [
+      "repeat",
+      "repeat"
+    ]
+  },
+  "hazard_stripe": {
+    "file": "hazard_stripe.jpg",
+    "type": "albedo",
+    "repeat": [
+      1,
+      1
+    ],
+    "use": "Diagonal ochre and graphite guard bands. Repeat along the long edge of a beam or curb.",
+    "colorSpace": "srgb",
+    "wrap": [
+      "repeat",
+      "repeat"
+    ]
+  },
+  "steel_grime": {
+    "file": "steel_grime.png",
+    "type": "grime",
+    "repeat": [
+      1,
+      1
+    ],
+    "use": "Linear grayscale multiplier for painted enclosure color. White is clean paint.",
+    "colorSpace": "linear",
+    "wrap": [
+      "repeat",
+      "repeat"
+    ]
+  },
+  "steel_roughness": {
+    "file": "steel_roughness.png",
+    "type": "roughness",
+    "repeat": [
+      1,
+      1
+    ],
+    "use": "Linear grayscale roughness near 0.48. Sample green and set scalar roughness to 1.",
+    "colorSpace": "linear",
+    "wrap": [
+      "repeat",
+      "repeat"
+    ]
+  },
+  "lane_solid": {
+    "file": "lane_solid.png",
+    "type": "decal",
+    "repeat": [
+      1,
+      1
+    ],
+    "use": "Solid aisle edge, horizontal along U. Paint is 0.14 m wide at this scale.",
+    "suggestedSizeM": [
+      4,
+      1
+    ],
+    "colorSpace": "srgb",
+    "alpha": "straight",
+    "wrap": [
+      "repeat",
+      "clamp"
+    ]
+  },
+  "lane_dashed": {
+    "file": "lane_dashed.png",
+    "type": "decal",
+    "repeat": [
+      1,
+      1
+    ],
+    "use": "Dashed fork-lane edge, horizontal along U. Paint is 0.14 m wide.",
+    "suggestedSizeM": [
+      4,
+      1
+    ],
+    "colorSpace": "srgb",
+    "alpha": "straight",
+    "wrap": [
+      "repeat",
+      "clamp"
+    ]
+  },
+  "walkway_arrow": {
+    "file": "walkway_arrow.png",
+    "type": "decal",
+    "repeat": [
+      1,
+      1
+    ],
+    "use": "Walkway direction. Points right in UV space, toward +U.",
+    "suggestedSizeM": [
+      1.25,
+      1.25
+    ],
+    "colorSpace": "srgb",
+    "alpha": "straight",
+    "wrap": [
+      "clamp",
+      "clamp"
+    ]
+  },
+  "walkway_chevrons": {
+    "file": "walkway_chevrons.png",
+    "type": "decal",
+    "repeat": [
+      1,
+      1
+    ],
+    "use": "Paired flow chevrons pointing toward +U.",
+    "suggestedSizeM": [
+      1.2,
+      1.2
+    ],
+    "colorSpace": "srgb",
+    "alpha": "straight",
+    "wrap": [
+      "clamp",
+      "clamp"
+    ]
+  },
+  "keep_out_hatching": {
+    "file": "keep_out_hatching.png",
+    "type": "decal",
+    "repeat": [
+      1,
+      1
+    ],
+    "use": "Bounded diagonal safety hatch for a marked exclusion area.",
+    "suggestedSizeM": [
+      3.6,
+      1.8
+    ],
+    "colorSpace": "srgb",
+    "alpha": "straight",
+    "wrap": [
+      "clamp",
+      "clamp"
+    ]
+  },
+  "zone_l1": {
+    "file": "zone_l1.png",
+    "type": "decal",
+    "repeat": [
+      1,
+      1
+    ],
+    "use": "Subtle matte floor stencil, centered in the plane.",
+    "suggestedSizeM": [
+      4.0,
+      2.0
+    ],
+    "colorSpace": "srgb",
+    "alpha": "straight",
+    "wrap": [
+      "clamp",
+      "clamp"
+    ],
+    "label": "L1 · MEXANİKİ EMAL"
+  },
+  "zone_l2": {
+    "file": "zone_l2.png",
+    "type": "decal",
+    "repeat": [
+      1,
+      1
+    ],
+    "use": "Subtle matte floor stencil, centered in the plane.",
+    "suggestedSizeM": [
+      4.0,
+      2.0
+    ],
+    "colorSpace": "srgb",
+    "alpha": "straight",
+    "wrap": [
+      "clamp",
+      "clamp"
+    ],
+    "label": "L2 · YIĞIM VƏ SINAQ"
+  },
+  "zone_l3": {
+    "file": "zone_l3.png",
+    "type": "decal",
+    "repeat": [
+      1,
+      1
+    ],
+    "use": "Subtle matte floor stencil, centered in the plane.",
+    "suggestedSizeM": [
+      4.0,
+      2.0
+    ],
+    "colorSpace": "srgb",
+    "alpha": "straight",
+    "wrap": [
+      "clamp",
+      "clamp"
+    ],
+    "label": "L3 · ÖRTÜK VƏ QABLAŞDIRMA"
+  },
+  "zone_raw_stock": {
+    "file": "zone_raw_stock.png",
+    "type": "decal",
+    "repeat": [
+      1,
+      1
+    ],
+    "use": "Subtle matte floor stencil, centered in the plane.",
+    "suggestedSizeM": [
+      2.1,
+      1.05
+    ],
+    "colorSpace": "srgb",
+    "alpha": "straight",
+    "wrap": [
+      "clamp",
+      "clamp"
+    ],
+    "label": "XAMMAL"
+  },
+  "zone_shipping": {
+    "file": "zone_shipping.png",
+    "type": "decal",
+    "repeat": [
+      1,
+      1
+    ],
+    "use": "Subtle matte floor stencil, centered in the plane.",
+    "suggestedSizeM": [
+      2.3,
+      1.15
+    ],
+    "colorSpace": "srgb",
+    "alpha": "straight",
+    "wrap": [
+      "clamp",
+      "clamp"
+    ],
+    "label": "GÖNDƏRİŞ"
+  },
+  "nameplate_m101": {
+    "file": "nameplate_m101.png",
+    "type": "decal",
+    "repeat": [
+      1,
+      1
+    ],
+    "use": "Engraved brushed-metal ID plate for the machine fascia.",
+    "suggestedSizeM": [
+      0.42,
+      0.21
+    ],
+    "colorSpace": "srgb",
+    "alpha": "straight",
+    "wrap": [
+      "clamp",
+      "clamp"
+    ],
+    "label": "M101"
+  },
+  "nameplate_m102": {
+    "file": "nameplate_m102.png",
+    "type": "decal",
+    "repeat": [
+      1,
+      1
+    ],
+    "use": "Engraved brushed-metal ID plate for the machine fascia.",
+    "suggestedSizeM": [
+      0.42,
+      0.21
+    ],
+    "colorSpace": "srgb",
+    "alpha": "straight",
+    "wrap": [
+      "clamp",
+      "clamp"
+    ],
+    "label": "M102"
+  },
+  "nameplate_m201": {
+    "file": "nameplate_m201.png",
+    "type": "decal",
+    "repeat": [
+      1,
+      1
+    ],
+    "use": "Engraved brushed-metal ID plate for the machine fascia.",
+    "suggestedSizeM": [
+      0.42,
+      0.21
+    ],
+    "colorSpace": "srgb",
+    "alpha": "straight",
+    "wrap": [
+      "clamp",
+      "clamp"
+    ],
+    "label": "M201"
+  },
+  "nameplate_m202": {
+    "file": "nameplate_m202.png",
+    "type": "decal",
+    "repeat": [
+      1,
+      1
+    ],
+    "use": "Engraved brushed-metal ID plate for the machine fascia.",
+    "suggestedSizeM": [
+      0.42,
+      0.21
+    ],
+    "colorSpace": "srgb",
+    "alpha": "straight",
+    "wrap": [
+      "clamp",
+      "clamp"
+    ],
+    "label": "M202"
+  },
+  "nameplate_m301": {
+    "file": "nameplate_m301.png",
+    "type": "decal",
+    "repeat": [
+      1,
+      1
+    ],
+    "use": "Engraved brushed-metal ID plate for the machine fascia.",
+    "suggestedSizeM": [
+      0.42,
+      0.21
+    ],
+    "colorSpace": "srgb",
+    "alpha": "straight",
+    "wrap": [
+      "clamp",
+      "clamp"
+    ],
+    "label": "M301"
+  },
+  "nameplate_m302": {
+    "file": "nameplate_m302.png",
+    "type": "decal",
+    "repeat": [
+      1,
+      1
+    ],
+    "use": "Engraved brushed-metal ID plate for the machine fascia.",
+    "suggestedSizeM": [
+      0.42,
+      0.21
+    ],
+    "colorSpace": "srgb",
+    "alpha": "straight",
+    "wrap": [
+      "clamp",
+      "clamp"
+    ],
+    "label": "M302"
+  },
+  "factory_environment_ldr": {
+    "file": "factory_environment_ldr.png",
+    "type": "environment",
+    "repeat": [
+      1,
+      1
+    ],
+    "use": "AgX display-referred fallback for standard image loaders.",
+    "colorSpace": "srgb",
+    "projection": "equirectangular",
+    "suggestedIntensity": 0.3
+  },
+  "factory_environment": {
+    "file": "factory_environment.hdr",
+    "type": "environment",
+    "repeat": [
+      1,
+      1
+    ],
+    "use": "Radiance RGBE panorama for PMREM and scene.environment. Keep the stage background separate.",
+    "colorSpace": "linear",
+    "projection": "equirectangular",
+    "suggestedIntensity": 0.35,
+    "fallback": "factory_environment_ldr"
+  }
+}

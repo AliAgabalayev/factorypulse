@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.env
+.env.*
+!.env.example
+node_modules/
+web/dist/
+backend/.runs/
+outputs/
+.DS_Store
+backend/.demo-runs/
+/_handoff/

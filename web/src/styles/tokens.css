@@ -1,0 +1,34 @@
+:root {
+  --bg-stage: #ece9e2;
+  --bg-paper: #f6f4ef;
+  --bg-paper-inset: #e7e4dc;
+  --bg-ink-solid: #181b1e;
+  --ink-primary: #181b1e;
+  --ink-secondary: #474e56;
+  --ink-muted: #727981;
+  --ink-inverse: #f6f4ef;
+  --rule-hairline: #d3cec4;
+  --rule-strong: #181b1e;
+  --grid-floor: #d6d1c7;
+  --steel-dark: #2c3238;
+  --steel-mid: #52606d;
+  --steel-light: #9aa4ae;
+  --steel-pale: #c8cfd6;
+  --signal-deviation: #c93b2b;
+  --signal-deviation-bg: #f8e7e5;
+  --status-supported: #1e6b4b;
+  --status-supported-bg: #e3f0ea;
+  --status-ruled-out: #6c737b;
+  --status-ruled-out-bg: #eae7e0;
+  --status-abstain: #a6631b;
+  --status-abstain-bg: #f6ede0;
+  --sku-std: #4a6572;
+  --sku-med: #7c8a96;
+  --sku-hpx: #b55a2a;
+  --sans: 'Source Sans 3 Variable', system-ui, sans-serif;
+  --serif: 'Audit Serif', Georgia, serif;
+  --mono: 'JetBrains Mono', ui-monospace, monospace;
+  --ease: cubic-bezier(.22, 1, .36, 1);
+  --topbar: 48px;
+  --rail-width: 440px;
+}

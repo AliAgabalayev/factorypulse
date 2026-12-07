@@ -1,0 +1,374 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  FactoryPulse — Top-Down 2D Plant Floor Plan (viewBox 0 0 800 336)
+  ==================================================================
+  INTERACTIVE ELEMENT IDs (13 total, sibling <g class="node"> layers):
+    Lines / Zones : #L1, #L2, #L3
+    Machines      : #M101, #M102, #M201, #M202, #M301, #M302
+    Stations      : #raw, #wip, #cure, #shipping
+
+  CSS HIGHLIGHT HOOKS (.hl):
+    * Add class="hl" to any of the 13 IDs (e.g. #L1.hl, #M102.hl, #M202.hl, #M302.hl)
+      to highlight that zone/machine in signal-deviation (#c93b2b) with
+      architectural corner brackets and softly dim unselected nodes (opacity 0.36).
+    * Highlighting a line (#L1.hl / #L2.hl / #L3.hl) automatically keeps its member
+      stations ([data-line="L1|L2|L3"]) at full opacity with highlighted outlines.
+    * Add class="hl hl-abstain" (e.g. #M302.hl.hl-abstain) for an amber dashed
+      abstention highlight using status-abstain (#a6631b).
+    * Optional fallback: add class="dim" to non-active nodes if :has() is unavailable.
+  All base structural linework uses currentColor so the plan adapts cleanly to
+  both screen (ink-primary) and A4 print themes.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 336" width="800" height="336" fill="none" role="img" aria-label="Kaspia Precision Flow Systems — Zavodun üstdən 2D planı və istehsal axını">
+  <defs>
+    <pattern id="fp-draft-grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" stroke="currentColor" stroke-opacity="0.08" stroke-width="0.7"/>
+    </pattern>
+    <marker id="fp-flow-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M1 1.5L7 4L1 6.5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="square" stroke-linejoin="miter"/>
+    </marker>
+    <marker id="fp-flow-arrow-muted" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M1 1.5L7 4L1 6.5" fill="none" stroke="currentColor" stroke-opacity="0.55" stroke-width="1.2" stroke-linecap="square" stroke-linejoin="miter"/>
+    </marker>
+  </defs>
+
+  <style>
+    .node, .zone-plate, .zone-frame, .corner-marks, .zone-label {
+      transition: opacity 180ms cubic-bezier(.22, 1, .36, 1),
+                  stroke 180ms cubic-bezier(.22, 1, .36, 1),
+                  fill 180ms cubic-bezier(.22, 1, .36, 1);
+    }
+    .node { cursor: pointer; }
+    .zone-plate { fill: currentColor; fill-opacity: 0.03; }
+    .station .zone-plate { fill: var(--bg-paper, #f6f4ef); fill-opacity: 0.96; }
+    .zone .zone-frame { stroke: currentColor; stroke-opacity: 0.38; stroke-width: 1; }
+    .station .zone-frame { stroke: currentColor; stroke-opacity: 0.85; stroke-width: 1.15; }
+    .corner-marks { stroke: currentColor; stroke-width: 2; opacity: 0; pointer-events: none; }
+    .zone-label {
+      fill: currentColor;
+      font: 600 17px var(--sans, 'Source Sans 3 Variable', system-ui, sans-serif);
+    }
+
+    /* Automatic dimming of non-highlighted peers */
+    svg:has(.hl) .node:not(.hl),
+    .node.dim {
+      opacity: 0.36;
+    }
+    /* Keep child stations crisp when their parent line is highlighted */
+    svg:has(#L1.hl) .node[data-line="L1"],
+    svg:has(#L2.hl) .node[data-line="L2"],
+    svg:has(#L3.hl) .node[data-line="L3"] {
+      opacity: 1;
+    }
+    svg:has(#L1.hl) .node[data-line="L1"] .zone-frame,
+    svg:has(#L2.hl) .node[data-line="L2"] .zone-frame,
+    svg:has(#L3.hl) .node[data-line="L3"] .zone-frame {
+      stroke: var(--signal-deviation, #c93b2b);
+      stroke-opacity: 0.95;
+    }
+
+    svg:has(#L3.hl-abstain) .node[data-line="L3"] .zone-frame {
+      stroke: var(--status-abstain, #a6631b);
+    }
+
+    /* Active deviation highlight (.hl) */
+    .node.hl .zone-plate {
+      fill: var(--signal-deviation-bg, #f8e7e5);
+      fill-opacity: 0.92;
+    }
+    .node.hl .zone-frame {
+      stroke: var(--signal-deviation, #c93b2b);
+      stroke-opacity: 1;
+      stroke-width: 1.85;
+    }
+    .node.hl .corner-marks {
+      stroke: var(--signal-deviation, #c93b2b);
+      opacity: 1;
+    }
+    .node.hl .zone-label {
+      fill: var(--signal-deviation, #c93b2b);
+    }
+
+    /* Abstain / insufficient-data highlight (.hl.hl-abstain) */
+    .node.hl.hl-abstain .zone-plate {
+      fill: var(--status-abstain-bg, #f6ede0);
+      fill-opacity: 0.95;
+    }
+    .node.hl.hl-abstain .zone-frame {
+      stroke: var(--status-abstain, #a6631b);
+      stroke-dasharray: 5 3;
+      stroke-opacity: 1;
+      stroke-width: 1.85;
+    }
+    .node.hl.hl-abstain .corner-marks {
+      stroke: var(--status-abstain, #a6631b);
+      opacity: 1;
+    }
+    .node.hl.hl-abstain .zone-label {
+      fill: var(--status-abstain, #a6631b);
+    }
+  </style>
+
+  <!-- Archival drafting sheet background & outer ISO border -->
+  <rect x="0.5" y="0.5" width="799" height="335" fill="var(--bg-paper, #f6f4ef)" stroke="currentColor" stroke-opacity="0.28" stroke-width="1"/>
+
+  <!-- Plant slab & architectural 1m drafting grid -->
+  <g id="plant-shell" pointer-events="none">
+    <rect x="20" y="42" width="760" height="272" fill="url(#fp-draft-grid)" stroke="currentColor" stroke-opacity="0.32" stroke-width="1.1"/>
+    <!-- North & West perimeter wall thickness -->
+    <path d="M20 314V42H780" stroke="currentColor" stroke-opacity="0.72" stroke-width="2.4"/>
+    <!-- Structural steel H-columns along north bay line -->
+    <g fill="currentColor" fill-opacity="0.65">
+      <rect x="18" y="39" width="6" height="6"/>
+      <rect x="112" y="39" width="6" height="6"/>
+      <rect x="206" y="39" width="6" height="6"/>
+      <rect x="300" y="39" width="6" height="6"/>
+      <rect x="396" y="39" width="6" height="6"/>
+      <rect x="492" y="39" width="6" height="6"/>
+      <rect x="588" y="39" width="6" height="6"/>
+      <rect x="684" y="39" width="6" height="6"/>
+      <rect x="776" y="39" width="6" height="6"/>
+    </g>
+
+    <!-- South painted safety walkway & directional flow chevrons -->
+    <rect x="24" y="276" width="752" height="30" fill="#c9a23f" fill-opacity="0.13" stroke="currentColor" stroke-opacity="0.24" stroke-width="0.9"/>
+    <line x1="24" y1="280" x2="776" y2="280" stroke="#c9a23f" stroke-opacity="0.55" stroke-width="1"/>
+    <line x1="24" y1="302" x2="776" y2="302" stroke="#c9a23f" stroke-opacity="0.55" stroke-width="1"/>
+    <!-- Walkway end safety hatches -->
+    <g stroke="currentColor" stroke-opacity="0.32" stroke-width="1">
+      <path d="M30 282L36 300M36 282L42 300M42 282L48 300M48 282L54 300"/>
+      <path d="M746 282L752 300M752 282L758 300M758 282L764 300M764 282L770 300"/>
+    </g>
+    <!-- Walkway directional arrows -->
+    <g stroke="currentColor" stroke-opacity="0.45" stroke-width="1.2" stroke-linecap="square">
+      <path d="M126 291H148M143 287.5L148.5 291L143 294.5"/>
+      <path d="M276 291H298M293 287.5L298.5 291L293 294.5"/>
+      <path d="M426 291H448M443 287.5L448.5 291L443 294.5"/>
+      <path d="M576 291H598M593 287.5L598.5 291L593 294.5"/>
+      <path d="M686 291H708M703 287.5L708.5 291L703 294.5"/>
+    </g>
+  </g>
+
+  <!-- ==================== ZONE BAYS (L1, L2, L3) ==================== -->
+
+  <!-- L1: Machining Bay (2 parallel CNCs) -->
+  <g id="L1" class="zone node" data-zone="L1">
+    <rect class="zone-plate" x="114" y="54" width="164" height="208"/>
+    <rect class="zone-frame" x="114" y="54" width="164" height="208"/>
+    <path class="corner-marks" d="M114 66V54H126M266 54H278V66M278 250V262H266M126 262H114V250"/>
+    <line x1="114" y1="74" x2="278" y2="74" stroke="currentColor" stroke-opacity="0.18" stroke-width="0.8"/>
+    <text x="122" y="71" class="zone-label">Mexaniki emal</text>
+  </g>
+
+  <!-- L2: Assembly & Leak Test Bay -->
+  <g id="L2" class="zone node" data-zone="L2">
+    <rect class="zone-plate" x="298" y="54" width="200" height="208"/>
+    <rect class="zone-frame" x="298" y="54" width="200" height="208"/>
+    <path class="corner-marks" d="M298 66V54H310M486 54H498V66M498 250V262H486M310 262H298V250"/>
+    <line x1="298" y1="74" x2="498" y2="74" stroke="currentColor" stroke-opacity="0.18" stroke-width="0.8"/>
+    <text x="306" y="71" class="zone-label">Yığım və sınaq</text>
+  </g>
+
+  <!-- L3: Coating, Curing & Packing Bay -->
+  <g id="L3" class="zone node" data-zone="L3">
+    <rect class="zone-plate" x="514" y="54" width="190" height="208"/>
+    <rect class="zone-frame" x="514" y="54" width="190" height="208"/>
+    <path class="corner-marks" d="M514 66V54H526M692 54H704V66M704 250V262H692M526 262H514V250"/>
+    <line x1="514" y1="74" x2="704" y2="74" stroke="currentColor" stroke-opacity="0.18" stroke-width="0.8"/>
+    <text x="522" y="71" class="zone-label">Boya və qablaşdırma</text>
+  </g>
+
+  <!-- ==================== MATERIAL FLOW CONNECTORS ==================== -->
+  <g id="flow-lines" stroke="currentColor" stroke-opacity="0.62" stroke-width="1.2" stroke-linecap="square" stroke-linejoin="miter" pointer-events="none">
+    <!-- Raw stock -> parallel split into M101 & M102 -->
+    <path d="M96 156H106"/>
+    <path d="M106 112V198"/>
+    <path d="M106 112H129" marker-end="url(#fp-flow-arrow)"/>
+    <path d="M106 198H129" marker-end="url(#fp-flow-arrow)"/>
+    <!-- Parallel merge M101 & M102 -> M201 -->
+    <path d="M256 112H286"/>
+    <path d="M256 198H286"/>
+    <path d="M286 112V198"/>
+    <path d="M286 160H305" marker-end="url(#fp-flow-arrow)"/>
+    <!-- L2 internal: M201 -> wip -> M202 -->
+    <path d="M368 160H382" marker-end="url(#fp-flow-arrow)"/>
+    <path d="M414 160H428" marker-end="url(#fp-flow-arrow)"/>
+    <!-- L2 -> L3 -->
+    <path d="M488 160H520" marker-end="url(#fp-flow-arrow)"/>
+    <!-- L3 internal: M301 -> cure -> M302 -->
+    <path d="M578 160H590" marker-end="url(#fp-flow-arrow)"/>
+    <path d="M622 160H634" marker-end="url(#fp-flow-arrow)"/>
+    <!-- L3 -> shipping -->
+    <path d="M694 160H716" marker-end="url(#fp-flow-arrow)"/>
+  </g>
+
+  <!-- Auxiliary non-ID context: Seal kit side feed into M201 -->
+  <g id="aux-seal-kit" pointer-events="none" opacity="0.7">
+    <rect x="306" y="82" width="92" height="25" fill="var(--bg-paper, #f6f4ef)" stroke="currentColor" stroke-opacity="0.45" stroke-width="0.9" stroke-dasharray="3 2"/>
+    <text x="352" y="100" class="zone-label" text-anchor="middle">Möhür dəsti</text>
+    <path d="M338 107V118" stroke="currentColor" stroke-opacity="0.55" stroke-width="1" stroke-dasharray="2.5 2" marker-end="url(#fp-flow-arrow-muted)"/>
+  </g>
+
+  <!-- ==================== STATIONS & MACHINES (10 NODES) ==================== -->
+
+  <!-- raw: Raw Stock Storage -->
+  <g id="raw" class="station node">
+    <rect class="zone-plate" x="30" y="104" width="66" height="104"/>
+    <rect class="zone-frame" x="30" y="104" width="66" height="104"/>
+    <path class="corner-marks" d="M30 114V104H40M86 104H96V114M96 198V208H86M40 208H30V198"/>
+    <!-- Top-down bar stock racks & stacked billets -->
+    <g stroke="currentColor" stroke-opacity="0.65" stroke-width="1">
+      <rect x="37" y="114" width="52" height="18" fill="currentColor" fill-opacity="0.06"/>
+      <path d="M40 120H86M40 126H86" stroke-width="1.2"/>
+      <rect x="37" y="142" width="52" height="22" fill="currentColor" fill-opacity="0.06"/>
+      <path d="M40 148H86M40 153H86M40 158H86" stroke-width="1.2"/>
+      <rect x="37" y="174" width="52" height="22" fill="currentColor" fill-opacity="0.06"/>
+      <path d="M40 180H86M40 185H86M40 190H86" stroke-width="1.2"/>
+    </g>
+    <text x="63" y="224" class="zone-label" text-anchor="middle">Xammal</text>
+  </g>
+
+  <!-- M101: Parallel CNC Centre 1 -->
+  <g id="M101" class="station node" data-line="L1">
+    <rect class="zone-plate" x="132" y="86" width="124" height="52"/>
+    <rect class="zone-frame" x="132" y="86" width="124" height="52"/>
+    <path class="corner-marks" d="M132 95V86H141M247 86H256V95M256 129V138H247M141 138H132V129"/>
+    <!-- Top-down CNC details: work chamber, spindle crosshair, doors, console -->
+    <rect x="140" y="93" width="66" height="38" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-opacity="0.55" stroke-width="0.9"/>
+    <circle cx="173" cy="112" r="10" stroke="currentColor" stroke-opacity="0.7" stroke-width="1"/>
+    <circle cx="173" cy="112" r="3" fill="currentColor" fill-opacity="0.55"/>
+    <path d="M159 112H187M173 98V126" stroke="currentColor" stroke-opacity="0.4" stroke-width="0.8"/>
+    <!-- Sliding guard doors on south edge -->
+    <path d="M152 138V135H194V138" stroke="currentColor" stroke-opacity="0.8" stroke-width="1.3"/>
+    <!-- Right CNC control panel & chip unit -->
+    <rect x="213" y="93" width="35" height="22" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-opacity="0.5" stroke-width="0.9"/>
+    <path d="M218 99H242M218 104H238M218 109H232" stroke="currentColor" stroke-opacity="0.5" stroke-width="0.9"/>
+    <text x="194" y="152" class="zone-label" text-anchor="middle">CNC 1</text>
+  </g>
+
+  <!-- M102: Parallel CNC Centre 2 -->
+  <g id="M102" class="station node" data-line="L1">
+    <rect class="zone-plate" x="132" y="172" width="124" height="52"/>
+    <rect class="zone-frame" x="132" y="172" width="124" height="52"/>
+    <path class="corner-marks" d="M132 181V172H141M247 172H256V181M256 215V224H247M141 224H132V215"/>
+    <!-- Top-down CNC details -->
+    <rect x="140" y="179" width="66" height="38" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-opacity="0.55" stroke-width="0.9"/>
+    <circle cx="173" cy="198" r="10" stroke="currentColor" stroke-opacity="0.7" stroke-width="1"/>
+    <circle cx="173" cy="198" r="3" fill="currentColor" fill-opacity="0.55"/>
+    <path d="M159 198H187M173 184V212" stroke="currentColor" stroke-opacity="0.4" stroke-width="0.8"/>
+    <path d="M152 224V221H194V224" stroke="currentColor" stroke-opacity="0.8" stroke-width="1.3"/>
+    <rect x="213" y="179" width="35" height="22" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-opacity="0.5" stroke-width="0.9"/>
+    <path d="M218 185H242M218 190H238M218 195H232" stroke="currentColor" stroke-opacity="0.5" stroke-width="0.9"/>
+    <text x="194" y="238" class="zone-label" text-anchor="middle">CNC 2</text>
+  </g>
+
+  <!-- M201: Assembly Cell -->
+  <g id="M201" class="station node" data-line="L2">
+    <rect class="zone-plate" x="308" y="120" width="60" height="84"/>
+    <rect class="zone-frame" x="308" y="120" width="60" height="84"/>
+    <path class="corner-marks" d="M308 129V120H317M359 120H368V129M368 195V204H359M317 204H308V195"/>
+    <!-- Top-down assembly bench, parts bins & dual fixtures -->
+    <rect x="314" y="126" width="48" height="14" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-opacity="0.45" stroke-width="0.8"/>
+    <line x1="330" y1="126" x2="330" y2="140" stroke="currentColor" stroke-opacity="0.4" stroke-width="0.8"/>
+    <line x1="346" y1="126" x2="346" y2="140" stroke="currentColor" stroke-opacity="0.4" stroke-width="0.8"/>
+    <rect x="315" y="148" width="46" height="36" fill="currentColor" fill-opacity="0.04" stroke="currentColor" stroke-opacity="0.5" stroke-width="0.9"/>
+    <circle cx="328" cy="166" r="6" stroke="currentColor" stroke-opacity="0.65" stroke-width="1"/>
+    <circle cx="348" cy="166" r="6" stroke="currentColor" stroke-opacity="0.65" stroke-width="1"/>
+    <text x="338" y="220" class="zone-label" text-anchor="middle">Yığım</text>
+  </g>
+
+  <!-- wip: Inter-operation WIP Buffer Rack -->
+  <g id="wip" class="station node" data-line="L2">
+    <rect class="zone-plate" x="384" y="128" width="30" height="68"/>
+    <rect class="zone-frame" x="384" y="128" width="30" height="68"/>
+    <path class="corner-marks" d="M384 136V128H392M406 128H414V136M414 188V196H406M392 196H384V188"/>
+    <!-- Top-down slotted buffer rack shelves -->
+    <g stroke="currentColor" stroke-opacity="0.55" stroke-width="0.9">
+      <line x1="388" y1="141" x2="410" y2="141"/>
+      <line x1="388" y1="154" x2="410" y2="154"/>
+      <line x1="388" y1="167" x2="410" y2="167"/>
+      <line x1="388" y1="180" x2="410" y2="180"/>
+      <rect x="391" y="144" width="16" height="7" fill="currentColor" fill-opacity="0.1"/>
+      <rect x="391" y="170" width="16" height="7" fill="currentColor" fill-opacity="0.1"/>
+    </g>
+    <text x="399" y="250" class="zone-label" text-anchor="middle">Ara rəf</text>
+  </g>
+
+  <!-- M202: Hydrostatic Leak Test Rig -->
+  <g id="M202" class="station node" data-line="L2">
+    <rect class="zone-plate" x="430" y="120" width="58" height="84"/>
+    <rect class="zone-frame" x="430" y="120" width="58" height="84"/>
+    <path class="corner-marks" d="M430 129V120H439M479 120H488V129M488 195V204H479M439 204H430V195"/>
+    <!-- Top-down pressure basin, dual manometers & test manifold -->
+    <circle cx="446" cy="133" r="5" stroke="currentColor" stroke-opacity="0.7" stroke-width="0.9"/>
+    <path d="M446 133L449 130" stroke="currentColor" stroke-width="1"/>
+    <circle cx="468" cy="133" r="5" stroke="currentColor" stroke-opacity="0.7" stroke-width="0.9"/>
+    <path d="M468 133L471 131" stroke="currentColor" stroke-width="1"/>
+    <rect x="437" y="145" width="44" height="39" fill="currentColor" fill-opacity="0.06" stroke="currentColor" stroke-opacity="0.55" stroke-width="0.9"/>
+    <circle cx="459" cy="164.5" r="11" stroke="currentColor" stroke-opacity="0.75" stroke-width="1" stroke-dasharray="3 2"/>
+    <path d="M442 164.5H476" stroke="currentColor" stroke-opacity="0.5" stroke-width="0.9"/>
+    <text x="459" y="220" class="zone-label" text-anchor="middle">Sınaq</text>
+  </g>
+
+  <!-- M301: Powder Coating Booth -->
+  <g id="M301" class="station node" data-line="L3">
+    <rect class="zone-plate" x="522" y="116" width="56" height="88"/>
+    <rect class="zone-frame" x="522" y="116" width="56" height="88"/>
+    <path class="corner-marks" d="M522 125V116H531M569 116H578V125M578 195V204H569M531 204H522V195"/>
+    <!-- Top-down powder booth: overhead track, spray heads & oven chamber -->
+    <line x1="522" y1="160" x2="578" y2="160" stroke="currentColor" stroke-opacity="0.6" stroke-width="1" stroke-dasharray="3.5 2"/>
+    <rect x="528" y="123" width="44" height="24" fill="currentColor" fill-opacity="0.06" stroke="currentColor" stroke-opacity="0.48" stroke-width="0.8"/>
+    <rect x="528" y="170" width="44" height="20" fill="currentColor" fill-opacity="0.06" stroke="currentColor" stroke-opacity="0.48" stroke-width="0.8"/>
+    <!-- Opposed spray nozzle vectors -->
+    <path d="M539 147V154M561 147V154M539 170V164M561 170V164" stroke="currentColor" stroke-opacity="0.7" stroke-width="1.1"/>
+    <text x="550" y="220" class="zone-label" text-anchor="middle">Boya</text>
+  </g>
+
+  <!-- cure: Curing Racks -->
+  <g id="cure" class="station node" data-line="L3">
+    <rect class="zone-plate" x="592" y="124" width="30" height="72"/>
+    <rect class="zone-frame" x="592" y="124" width="30" height="72"/>
+    <path class="corner-marks" d="M592 132V124H600M614 124H622V132M622 188V196H614M600 196H592V188"/>
+    <!-- Top-down curing suspension rails -->
+    <g stroke="currentColor" stroke-opacity="0.6" stroke-width="1">
+      <line x1="598" y1="131" x2="598" y2="189"/>
+      <line x1="607" y1="131" x2="607" y2="189"/>
+      <line x1="616" y1="131" x2="616" y2="189"/>
+      <path d="M595 142H619M595 160H619M595 178H619" stroke-opacity="0.38" stroke-width="0.8"/>
+    </g>
+    <text x="607" y="250" class="zone-label" text-anchor="middle">Qurutma</text>
+  </g>
+
+  <!-- M302: Packing Station -->
+  <g id="M302" class="station node" data-line="L3">
+    <rect class="zone-plate" x="636" y="120" width="58" height="84"/>
+    <rect class="zone-frame" x="636" y="120" width="58" height="84"/>
+    <path class="corner-marks" d="M636 129V120H645M685 120H694V129M694 195V204H685M645 204H636V195"/>
+    <!-- Top-down packing hood, roller track & sealed cartons -->
+    <rect x="642" y="128" width="46" height="22" fill="currentColor" fill-opacity="0.07" stroke="currentColor" stroke-opacity="0.55" stroke-width="0.9"/>
+    <path d="M645 156H686M645 162H686M645 168H686" stroke="currentColor" stroke-opacity="0.45" stroke-width="0.9"/>
+    <rect x="644" y="173" width="16" height="14" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-opacity="0.7" stroke-width="0.9"/>
+    <path d="M644 180H660" stroke="currentColor" stroke-opacity="0.5" stroke-width="0.8"/>
+    <rect x="666" y="173" width="16" height="14" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-opacity="0.7" stroke-width="0.9"/>
+    <path d="M666 180H682" stroke="currentColor" stroke-opacity="0.5" stroke-width="0.8"/>
+    <text x="665" y="220" class="zone-label" text-anchor="middle">Qablaşdırma</text>
+  </g>
+
+  <!-- shipping: Shipping Dock -->
+  <g id="shipping" class="station node">
+    <rect class="zone-plate" x="718" y="104" width="56" height="104"/>
+    <rect class="zone-frame" x="718" y="104" width="56" height="104"/>
+    <path class="corner-marks" d="M718 114V104H728M764 104H774V114M774 198V208H764M728 208H718V198"/>
+    <!-- Roll-up dock door ribs on east perimeter -->
+    <path d="M770 116V196" stroke="currentColor" stroke-width="2.2" stroke-dasharray="4 2"/>
+    <!-- Two export wood pallets with diagonal brace marks -->
+    <g stroke="currentColor" stroke-opacity="0.68" stroke-width="0.95">
+      <rect x="726" y="118" width="32" height="30" fill="currentColor" fill-opacity="0.07"/>
+      <path d="M726 118L758 148M758 118L726 148" stroke-opacity="0.35"/>
+      <rect x="726" y="162" width="32" height="30" fill="currentColor" fill-opacity="0.07"/>
+      <path d="M726 162L758 192M758 162L726 192" stroke-opacity="0.35"/>
+    </g>
+    <text x="746" y="250" class="zone-label" text-anchor="middle">Göndəriş</text>
+  </g>
+
+</svg>

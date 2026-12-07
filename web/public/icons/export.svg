@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter">
+  <!-- Export technical dossier: archival report sheet with outward dispatch arrow -->
+  <path d="M12.5 4.5H5V19.5H19V11.5"/>
+  <path d="M8 13.5H13.5M8 16.5H15.5" stroke-width="1.2"/>
+  <path d="M13 11L19.5 4.5"/>
+  <path d="M15 4.5H19.5V9"/>
+</svg>

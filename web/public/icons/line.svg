@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter">
+  <!-- Three sequential stations along process line -->
+  <rect x="2.5" y="9" width="4.5" height="6"/>
+  <rect x="9.75" y="9" width="4.5" height="6"/>
+  <rect x="17" y="9" width="4.5" height="6"/>
+  <!-- Connecting flow conduits & directional chevron -->
+  <path d="M7 12H9.75M14.25 12H17"/>
+  <path d="M4.75 5.5H19.5M17.2 3.5L19.5 5.5L17.2 7.5" stroke-width="1.2"/>
+  <!-- Baseline datum bar -->
+  <path d="M2.5 18.5H21.5" stroke-width="1.1"/>
+</svg>

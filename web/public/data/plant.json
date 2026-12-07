@@ -1,0 +1,252 @@
+{
+  "lines": [
+    {
+      "id": "L1",
+      "name": "machining"
+    },
+    {
+      "id": "L2",
+      "name": "assembly and test"
+    },
+    {
+      "id": "L3",
+      "name": "finishing"
+    }
+  ],
+  "machines": [
+    {
+      "id": "M101",
+      "lineId": "L1",
+      "kind": "cnc_centre",
+      "upstreamId": null
+    },
+    {
+      "id": "M102",
+      "lineId": "L1",
+      "kind": "cnc_centre",
+      "upstreamId": null
+    },
+    {
+      "id": "M201",
+      "lineId": "L2",
+      "kind": "assembly_cell",
+      "upstreamId": null
+    },
+    {
+      "id": "M202",
+      "lineId": "L2",
+      "kind": "hydro_test_rig",
+      "upstreamId": "M201"
+    },
+    {
+      "id": "M301",
+      "lineId": "L3",
+      "kind": "powder_coat_line",
+      "upstreamId": null
+    },
+    {
+      "id": "M302",
+      "lineId": "L3",
+      "kind": "pack_station",
+      "upstreamId": "M301"
+    }
+  ],
+  "skus": [
+    {
+      "id": "VB-STD",
+      "lineId": "L1",
+      "description": "valve body DN50, cast brass, machined",
+      "family": "valve_body"
+    },
+    {
+      "id": "VB-MED",
+      "lineId": "L1",
+      "description": "flanged valve body DN80, carbon steel, machined",
+      "family": "valve_body"
+    },
+    {
+      "id": "VB-HPX",
+      "lineId": "L1",
+      "description": "high-pressure valve body DN50, alloy forging, machined",
+      "family": "valve_body"
+    },
+    {
+      "id": "AS-STD",
+      "lineId": "L2",
+      "description": "ball valve assembly DN50, pressure tested",
+      "family": "valve_assembly"
+    },
+    {
+      "id": "AS-HPX",
+      "lineId": "L2",
+      "description": "high-pressure ball valve assembly DN50, pressure tested",
+      "family": "valve_assembly"
+    },
+    {
+      "id": "PK-STD",
+      "lineId": "L3",
+      "description": "powder-coated valve, standard packing",
+      "family": "finished_valve"
+    },
+    {
+      "id": "PK-EXP",
+      "lineId": "L3",
+      "description": "powder-coated valve, export packing",
+      "family": "finished_valve"
+    }
+  ],
+  "routings": [
+    {
+      "machineId": "M101",
+      "skuId": "VB-STD",
+      "idealCycleMin": 2
+    },
+    {
+      "machineId": "M101",
+      "skuId": "VB-MED",
+      "idealCycleMin": 4
+    },
+    {
+      "machineId": "M101",
+      "skuId": "VB-HPX",
+      "idealCycleMin": 10
+    },
+    {
+      "machineId": "M102",
+      "skuId": "VB-STD",
+      "idealCycleMin": 2
+    },
+    {
+      "machineId": "M102",
+      "skuId": "VB-MED",
+      "idealCycleMin": 4
+    },
+    {
+      "machineId": "M102",
+      "skuId": "VB-HPX",
+      "idealCycleMin": 10
+    },
+    {
+      "machineId": "M201",
+      "skuId": "AS-STD",
+      "idealCycleMin": 3
+    },
+    {
+      "machineId": "M201",
+      "skuId": "AS-HPX",
+      "idealCycleMin": 6
+    },
+    {
+      "machineId": "M202",
+      "skuId": "AS-STD",
+      "idealCycleMin": 3.2
+    },
+    {
+      "machineId": "M202",
+      "skuId": "AS-HPX",
+      "idealCycleMin": 6.4
+    },
+    {
+      "machineId": "M301",
+      "skuId": "PK-STD",
+      "idealCycleMin": 1.6
+    },
+    {
+      "machineId": "M301",
+      "skuId": "PK-EXP",
+      "idealCycleMin": 1.9
+    },
+    {
+      "machineId": "M302",
+      "skuId": "PK-STD",
+      "idealCycleMin": 1.61
+    },
+    {
+      "machineId": "M302",
+      "skuId": "PK-EXP",
+      "idealCycleMin": 1.92
+    }
+  ],
+  "zones": [
+    {
+      "id": "raw-stock",
+      "kind": "raw_stock",
+      "position": "start"
+    },
+    {
+      "id": "wip-rack",
+      "kind": "wip_rack",
+      "position": "between",
+      "lineId": "L2",
+      "afterMachine": "M201",
+      "beforeMachine": "M202"
+    },
+    {
+      "id": "cure-rack",
+      "kind": "cure_rack",
+      "position": "between",
+      "lineId": "L3",
+      "afterMachine": "M301",
+      "beforeMachine": "M302"
+    },
+    {
+      "id": "seal-kit-store",
+      "kind": "seal_kit_store",
+      "position": "side",
+      "lineId": "L2",
+      "beforeMachine": "M201"
+    },
+    {
+      "id": "shipping",
+      "kind": "shipping_dock",
+      "position": "end"
+    }
+  ],
+  "flowEdges": [
+    {
+      "from": "raw-stock",
+      "to": "L1",
+      "kind": "main"
+    },
+    {
+      "from": "L1",
+      "to": "L2",
+      "kind": "main"
+    },
+    {
+      "from": "L2",
+      "to": "L3",
+      "kind": "main"
+    },
+    {
+      "from": "L3",
+      "to": "shipping",
+      "kind": "main"
+    },
+    {
+      "from": "M201",
+      "to": "wip-rack",
+      "kind": "internal"
+    },
+    {
+      "from": "wip-rack",
+      "to": "M202",
+      "kind": "internal"
+    },
+    {
+      "from": "M301",
+      "to": "cure-rack",
+      "kind": "internal"
+    },
+    {
+      "from": "cure-rack",
+      "to": "M302",
+      "kind": "internal"
+    },
+    {
+      "from": "seal-kit-store",
+      "to": "M201",
+      "kind": "feed"
+    }
+  ]
+}

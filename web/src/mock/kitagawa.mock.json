@@ -1,0 +1,210 @@
+{
+  "meta": {
+    "mock": true,
+    "note": "MOCK demo data shaped to the F1 design targets; NOT computed from the dataset. Replace with engine output.",
+    "baseline": "2026-09-07..2026-11-01",
+    "current": "2026-11-02..2026-11-29",
+    "line": "L1",
+    "generator": "static UI fixture"
+  },
+  "kpi": {
+    "id": "units_per_run_hour",
+    "label_az": "İş saatına düşən məhsul (L1)",
+    "unit": "ədəd/saat",
+    "baseline": 18.6255,
+    "current": 15.890484,
+    "change_pct": -14.68
+  },
+  "segments": [
+    {
+      "sku": "VB-STD",
+      "ideal_cycle_min": 2.0,
+      "baselineShare": 0.5,
+      "currentShare": 0.37,
+      "baselineRate": 27.0,
+      "currentRate": 27.945,
+      "rate_change_pct": 3.5
+    },
+    {
+      "sku": "VB-MED",
+      "ideal_cycle_min": 4.0,
+      "baselineShare": 0.3,
+      "currentShare": 0.24,
+      "baselineRate": 13.425,
+      "currentRate": 13.8949,
+      "rate_change_pct": 3.5
+    },
+    {
+      "sku": "VB-HPX",
+      "ideal_cycle_min": 10.0,
+      "baselineShare": 0.2,
+      "currentShare": 0.39,
+      "baselineRate": 5.49,
+      "currentRate": 5.6822,
+      "rate_change_pct": 3.5
+    }
+  ],
+  "effects": {
+    "method": "Kitagawa (symmetric, averaged weights)",
+    "rate": 0.5946469999999998,
+    "mix": -3.329663,
+    "total": -2.735015999999998,
+    "check": "baseline + rate + mix = current",
+    "display_4dp": {
+      "baseline": 18.6255,
+      "current": 15.8905,
+      "rate": 0.5947,
+      "mix": -3.3297,
+      "per_segment_rate": {
+        "VB-STD": 0.4111,
+        "VB-MED": 0.1269,
+        "VB-HPX": 0.0567
+      },
+      "per_segment_mix": {
+        "VB-STD": -1.3279,
+        "VB-MED": 0.2159,
+        "VB-HPX": -2.2177
+      },
+      "note": "4-dp display values, largest-remainder rounded so parts add exactly; exact values in the fields above"
+    }
+  },
+  "per_segment_rate": [
+    {
+      "sku": "VB-STD",
+      "value": 0.41107500000000013
+    },
+    {
+      "sku": "VB-MED",
+      "value": 0.12687299999999976
+    },
+    {
+      "sku": "VB-HPX",
+      "value": 0.05669899999999992
+    }
+  ],
+  "per_segment_mix": [
+    {
+      "sku": "VB-STD",
+      "value": -1.3278860399999999,
+      "centred_on": "mean of baseline and current line rate"
+    },
+    {
+      "sku": "VB-MED",
+      "value": 0.21588252000000008,
+      "centred_on": "mean of baseline and current line rate"
+    },
+    {
+      "sku": "VB-HPX",
+      "value": -2.2176594800000005,
+      "centred_on": "mean of baseline and current line rate"
+    }
+  ],
+  "simpson": {
+    "all_segments_up": true,
+    "total_down": true
+  },
+  "scrap": {
+    "id": "scrap_rate",
+    "label_az": "Brak payı (L1)",
+    "unit": "%",
+    "weights": "produced-unit shares",
+    "baseline_pct": 1.5266972698719499,
+    "current_pct": 1.9244515578002532,
+    "change_pp": 0.39775428792830325,
+    "segments": [
+      {
+        "sku": "VB-STD",
+        "baselineShare": 0.7248,
+        "currentShare": 0.6507,
+        "baselineRate_pct": 1.0,
+        "currentRate_pct": 0.96
+      },
+      {
+        "sku": "VB-MED",
+        "baselineShare": 0.2162,
+        "currentShare": 0.2099,
+        "baselineRate_pct": 1.8,
+        "currentRate_pct": 1.728
+      },
+      {
+        "sku": "VB-HPX",
+        "baselineShare": 0.059,
+        "currentShare": 0.1395,
+        "baselineRate_pct": 7.0,
+        "currentRate_pct": 6.72
+      }
+    ],
+    "effects": {
+      "rate_pp": -0.07062668618494435,
+      "mix_pp": 0.4683809741132478,
+      "check": "baseline + rate + mix = current",
+      "display_4dp": {
+        "baseline": 1.5267,
+        "current": 1.9245,
+        "rate": -0.0706,
+        "mix": 0.4684,
+        "per_segment_rate": {
+          "VB-STD": -0.0275,
+          "VB-MED": -0.0153,
+          "VB-HPX": -0.0278
+        },
+        "per_segment_mix": {
+          "VB-STD": 0.0553,
+          "VB-MED": -0.0003,
+          "VB-HPX": 0.4134
+        },
+        "note": "4-dp display values, largest-remainder rounded so parts add exactly; exact values in the fields above"
+      }
+    },
+    "per_segment_rate_pp": [
+      {
+        "sku": "VB-STD",
+        "value": -0.027509892730025208
+      },
+      {
+        "sku": "VB-MED",
+        "value": -0.015339446804390203
+      },
+      {
+        "sku": "VB-HPX",
+        "value": -0.02777734665052894
+      }
+    ],
+    "per_segment_mix_pp": [
+      {
+        "sku": "VB-STD",
+        "value": 0.05527008509767375
+      },
+      {
+        "sku": "VB-MED",
+        "value": -0.00024499642424077417
+      },
+      {
+        "sku": "VB-HPX",
+        "value": 0.41335588543981483
+      }
+    ]
+  },
+  "whatif": {
+    "description": "HPX share back to baseline at current per-SKU rates (all shares to baseline 50/30/20)",
+    "projected": 19.27741,
+    "vs_baseline_pct": 3.5
+  },
+  "secondary": {
+    "F2_M102_availability": {
+      "baseline": 0.915,
+      "current": 0.78
+    },
+    "F4_M202": {
+      "naive_worst": "S3 / OP-207",
+      "true_driver": "conditional seal-kit lot",
+      "lot_reject_pct": 9.5,
+      "other_lots_reject_pct": 1.8
+    },
+    "F5_M302_performance": {
+      "baseline": 0.88,
+      "current": 0.83,
+      "cause": "not isolated"
+    }
+  }
+}

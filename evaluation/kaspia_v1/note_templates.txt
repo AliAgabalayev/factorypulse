@@ -1,0 +1,201 @@
+# 200 distinct note templates (logbook + downtime notes + work-order descriptions); count | inside planted scope | outside | source | template
+   43 | in    5 | out   38 | event         | PK-EXP -> PK-STD
+   40 | in    9 | out   31 | event         | crane busy
+   39 | in    5 | out   34 | event         | PK-STD -> PK-EXP
+   39 | in    8 | out   31 | event         | waiting forklift
+   39 | in    5 | out   34 | event         | AS-STD -> AS-HPX
+   37 | in    3 | out   34 | event         | AS-HPX -> AS-STD
+   35 | in    4 | out   31 | event         | operator at other cell
+   35 | in    8 | out   27 | event         | racks still cooling
+   32 | in   10 | out   22 | event         | prox sensor misaligned
+   31 | in    3 | out   28 | event         | waiting coated parts
+   31 | in    8 | out   23 | event         | waiting <ID>
+   31 | in    7 | out   24 | event         | no <ID> at line
+   30 | in    7 | out   23 | event         | gauge check
+   29 | in    7 | out   22 | event         | QC audit hold
+   28 | in   23 | out    5 | event         | coolant low press
+   27 | in    5 | out   22 | event         | first-off hold
+   23 | in    5 | out   18 | event         | door switch intermittent
+   22 | in   10 | out   12 | event         | tool breakage op<N>
+   20 | in    9 | out   11 | event         | swarf build-up cleared
+   19 | in    5 | out   14 | event         | swarf auger stalled
+   18 | in    3 | out   15 | logbook       | <ID> PM done per checklist, <N> min (<ID>)
+   17 | in    2 | out   15 | event         | sensor reset
+   16 | in    6 | out   10 | event         | chips jammed conveyor
+   16 | in    1 | out   15 | event         | pusher misfeed
+   15 | in    3 | out   12 | event         | part jam cleared
+   15 | in    0 | out   15 | event         | prox sensor cleaned
+   15 | in    1 | out   14 | event         | infeed jam
+   15 | in    7 | out    8 | event         | VB-STD -> VB-HPX
+   13 | in    1 | out   12 | logbook       | <N>S round done at <ID>
+   13 | in    2 | out   11 | event         | chain jam
+   13 | in    0 | out   13 | event         | gun clog
+   13 | in    4 | out    9 | event         | tool magazine alarm
+   12 | in    4 | out    8 | logbook       | wk<N> plan <ID>: VB-STD <N>% / VB-MED <N>% / VB-HPX <N>% of hours
+   12 | in    2 | out   10 | logbook       | wk<N> plan <ID>: AS-STD <N>% / AS-HPX <N>% of hours
+   12 | in    3 | out    9 | logbook       | wk<N> plan <ID>: PK-STD <N>% / PK-EXP <N>% of hours
+   12 | in    5 | out    7 | logbook       | handover done, <N> pallets staged
+   12 | in    1 | out   11 | event         | VB-MED -> VB-STD
+   12 | in    5 | out    7 | event         | holder loose, reset
+   11 | in    2 | out    9 | logbook       | safety walk <ID>, <N> actions logged
+   11 | in    0 | out   11 | logbook       | <ID> changeover AS-HPX to AS-STD, <N> min
+   11 | in    0 | out   11 | event         | drive sprocket worn
+   11 | in    0 | out   11 | event         | powder feed unstable
+   11 | in    0 | out   11 | event         | conveyor stop
+   11 | in    3 | out    8 | event         | air pressure low
+   11 | in    5 | out    6 | event         | spindle temp alarm
+   11 | in    0 | out   11 | event         | clamp air leak
+   11 | in    2 | out    9 | event         | fixture locator loose
+   11 | in    4 | out    7 | event         | insert chipped, replaced
+   11 | in    3 | out    8 | event         | fixture clamp worn
+   11 | in    8 | out    3 | event         | coolant flow low
+   10 | in    6 | out    4 | logbook       | <ID> waiting on <ID> from stores, <N> min lost
+   10 | in    1 | out    9 | event         | VB-STD -> VB-MED
+   10 | in    4 | out    6 | event         | axis drive alarm
+   10 | in    0 | out   10 | event         | pulse valve stuck
+   10 | in    4 | out    6 | event         | fixture pad swap
+    9 | in    0 | out    9 | event         | gun purge
+    9 | in    0 | out    9 | event         | air regulator drifting
+    9 | in    6 | out    3 | event         | coolant level topped up
+    8 | in    2 | out    6 | logbook       | <ID> delivery from <ID> overdue, chasing
+    8 | in    1 | out    7 | event         | print head dirty
+    8 | in    1 | out    7 | event         | calibration
+    8 | in    0 | out    8 | event         | press slow
+    8 | in    2 | out    6 | event         | hydraulic pressure low
+    8 | in    1 | out    7 | event         | press stroke alarm
+    8 | in    1 | out    7 | event         | hydraulic pressure unstable
+    7 | in    1 | out    6 | logbook       | <ID> changeover PK-STD to PK-EXP, <N> min
+    7 | in    0 | out    7 | logbook       | <ID> changeover AS-STD to AS-HPX, <N> min
+    7 | in    4 | out    3 | event         | pump motor trip
+    7 | in    0 | out    7 | event         | hose weep
+    7 | in    2 | out    5 | event         | VB-HPX -> VB-MED
+    7 | in    3 | out    4 | event         | spindle load alarm
+    7 | in    3 | out    4 | event         | control froze, rebooted
+    7 | in    4 | out    3 | event         | VB-MED -> VB-HPX
+    7 | in    3 | out    4 | event         | VB-HPX -> VB-STD
+    7 | in    0 | out    7 | event         | ribbon sensor
+    6 | in    2 | out    4 | logbook       | pallet wrap roll changed
+    6 | in    1 | out    5 | event         | spindle warm-up cycle
+    6 | in    0 | out    6 | event         | filter dp high
+    6 | in    0 | out    6 | event         | filter change
+    6 | in    0 | out    6 | event         | press alarm reset
+    6 | in    4 | out    2 | event         | offset adjust
+    6 | in    1 | out    5 | event         | test pump slow ramp
+    6 | in    2 | out    4 | event         | printer smear
+    6 | in    2 | out    4 | wo            | monthly preventive maintenance: lubrication, axis backlash check, way covers
+    6 | in    3 | out    3 | wo            | tool breakage on op<N>, holder replaced
+    6 | in    3 | out    3 | wo            | swarf auger stalled, cleared
+    5 | in    1 | out    4 | logbook       | chip bins emptied, swarf skip swapped
+    5 | in    2 | out    3 | logbook       | carton magazine reloaded
+    5 | in    2 | out    3 | logbook       | <ID> hydro rejects above usual this shift, parts tagged for review
+    5 | in    3 | out    2 | event         | no BLK-STD at line
+    5 | in    2 | out    3 | wo            | proximity sensor misaligned, replaced and adjusted
+    4 | in    0 | out    4 | logbook       | printer ribbon changed
+    4 | in    0 | out    4 | logbook       | coolant conc <N>%, topped up
+    4 | in    1 | out    3 | logbook       | barcode verifier cleaned
+    4 | in    1 | out    3 | logbook       | press guard interlock tested at start of shift
+    4 | in    3 | out    1 | logbook       | <ID> coolant low-press alarm, reset and topped up, <N> min
+    4 | in    2 | out    2 | logbook       | WIP rack between <ID> and <ID> tidied
+    4 | in    1 | out    3 | logbook       | <ID> lot <ID> received from <ID>, QC conditional, released with deviation
+    4 | in    2 | out    2 | logbook       | <ID> spare parts on order for <ID>, ETA <DATE>
+    4 | in    0 | out    4 | event         | burner trip
+    4 | in    2 | out    2 | event         | no BLK-HPX at line
+    4 | in    0 | out    4 | wo            | press cylinder slow, valve block cleaned
+    4 | in    1 | out    3 | wo            | door switch intermittent, replaced
+    4 | in    0 | out    4 | wo            | air leak on clamp manifold, fittings replaced
+    3 | in    0 | out    3 | logbook       | booth cleaned at colour check
+    3 | in    0 | out    3 | logbook       | powder hopper refilled
+    3 | in    1 | out    2 | logbook       | test log exported to QA share
+    3 | in    1 | out    2 | logbook       | <ID> test pressure transducer calibration, result pass
+    3 | in    2 | out    1 | logbook       | first-off AS-STD torque audit done, sheet filed
+    3 | in    2 | out    1 | logbook       | <ID> coolant flow low, nozzles and strainer cleared, <N> min
+    3 | in    0 | out    3 | logbook       | kits staged for next shift: <N>
+    3 | in    1 | out    2 | logbook       | <ID> stopped <N> min: proximity sensor misaligned, maint attended
+    3 | in    0 | out    3 | logbook       | insert change <ID> at tool life
+    3 | in    0 | out    3 | logbook       | oven profile logged, <N> C at zone <N>
+    3 | in    0 | out    3 | logbook       | offsets adjusted on op<N> after first-off
+    3 | in    2 | out    1 | logbook       | <ID> changeover VB-HPX to VB-STD, <N> min
+    3 | in    1 | out    2 | logbook       | <ID> changeover PK-EXP to PK-STD, <N> min
+    3 | in    2 | out    1 | logbook       | hydro rig daily leak-check on master part done
+    3 | in    1 | out    2 | event         | waiting BLK-MED
+    3 | in    0 | out    3 | event         | oven temp low
+    3 | in    1 | out    2 | event         | program edit after first-off
+    3 | in    0 | out    3 | event         | pump reset
+    3 | in    1 | out    2 | event         | no BLK-MED at line
+    3 | in    0 | out    3 | wo            | monthly preventive maintenance: pump service, hoses, fixture pads
+    3 | in    0 | out    3 | wo            | powder gun clogged, hoses purged, nozzle replaced
+    3 | in    0 | out    3 | wo            | monthly preventive maintenance: press service, air system, guards
+    3 | in    1 | out    2 | wo            | test pressure transducer calibration, result pass
+    3 | in    0 | out    3 | wo            | monthly preventive maintenance: booth, guns, conveyor chain, oven burners
+    3 | in    1 | out    2 | wo            | monthly preventive maintenance: printer, conveyors, sensors
+    3 | in    2 | out    1 | wo            | spindle temperature alarm, chiller checked
+    2 | in    0 | out    2 | logbook       | BLK-MED delivery from <ID> overdue, chasing
+    2 | in    1 | out    1 | logbook       | first-off VB-HPX measured on CMM, report filed
+    2 | in    0 | out    2 | logbook       | cure rack area tidied, racks tagged by order
+    2 | in    0 | out    2 | logbook       | <ID> oven thermocouple calibration, result pass
+    2 | in    0 | out    2 | logbook       | first-off VB-STD measured on CMM, report filed
+    2 | in    0 | out    2 | logbook       | first-off AS-HPX torque audit done, sheet filed
+    2 | in    1 | out    1 | logbook       | <ID> expedite PO placed with <ID>
+    2 | in    0 | out    2 | logbook       | <ID> down <N> min, axis drive alarm
+    2 | in    1 | out    1 | logbook       | <ID> lot <ID> kitted to night shift until used up, day shifts on lot <ID>
+    2 | in    1 | out    1 | logbook       | <ID> changeover VB-HPX to VB-MED, <N> min
+    2 | in    0 | out    2 | logbook       | <ID> spindle probe calibration, result pass
+    2 | in    0 | out    2 | event         | waiting BLK-HPX
+    2 | in    0 | out    2 | event         | waiting BLK-STD
+    2 | in    0 | out    2 | event         | oven temp check
+    2 | in    0 | out    2 | wo            | hydraulic hose weeping, hose replaced
+    2 | in    0 | out    2 | wo            | axis drive alarm, parameters restored
+    2 | in    0 | out    2 | wo            | cure oven burner trip, igniter cleaned
+    2 | in    0 | out    2 | wo            | fixture locator loose, retightened
+    2 | in    0 | out    2 | wo            | printer ribbon sensor replaced
+    2 | in    1 | out    1 | wo            | control froze, rebooted and backed up
+    2 | in    0 | out    2 | wo            | oven thermocouple calibration, result pass
+    2 | in    0 | out    2 | wo            | pusher misfeed, end stop reset
+    2 | in    0 | out    2 | wo            | hydraulic pressure unstable, accumulator recharged
+    2 | in    0 | out    2 | wo            | powder pump unstable, venturi replaced
+    2 | in    1 | out    1 | wo            | test pump pressure ramp slow, relief valve reseated
+    2 | in    1 | out    1 | wo            | transfer jam at infeed, guide rail adjusted
+    2 | in    0 | out    2 | wo            | test fixture clamp worn, pads replaced
+    2 | in    0 | out    2 | wo            | new insert grade <ID> and revised feeds/speeds on all VB programs
+    2 | in    0 | out    2 | wo            | spindle probe calibration, result pass
+    2 | in    1 | out    1 | wo            | repeated coolant low-pressure stops, pump and lines inspection, parts on order
+    2 | in    1 | out    1 | wo            | swarf auger stalled, cleared, follow-up booked
+    1 | in    0 | out    1 | logbook       | BLK-MED lot <ID> rejected at incoming QC, returned to <ID>
+    1 | in    0 | out    1 | logbook       | <ID> down <N> min, press cylinder slow
+    1 | in    0 | out    1 | logbook       | <ID> down <N> min, regulator drifting
+    1 | in    0 | out    1 | logbook       | <ID> new hanger jigs for PK parts in use from this shift (<ID>)
+    1 | in    0 | out    1 | logbook       | <ID> stopped <N> min: fixture locator loose, maint attended
+    1 | in    0 | out    1 | logbook       | <ID> stopped <N> min: pulse cleaner valve stuck, maint attended
+    1 | in    0 | out    1 | logbook       | BLK-HPX lot <ID> received from <ID>, QC conditional, released with deviation
+    1 | in    0 | out    1 | logbook       | <ID> stopped <N> min: powder pump unstable, maint attended
+    1 | in    0 | out    1 | logbook       | <ID> down <N> min, printer ribbon sensor replaced
+    1 | in    0 | out    1 | logbook       | <ID> down <N> min, fixture locator loose
+    1 | in    0 | out    1 | logbook       | <ID> lot <ID> rejected at incoming QC, returned to <ID>
+    1 | in    0 | out    1 | logbook       | <ID> torque tool calibration, result pass
+    1 | in    0 | out    1 | logbook       | <ID> press fixture locating pins upgraded in use from this shift (<ID>)
+    1 | in    0 | out    1 | logbook       | <ID> down <N> min, press stroke alarm
+    1 | in    0 | out    1 | logbook       | IGNORE OVEN TEMP ALARM - sensor dirty, ticket raised
+    1 | in    0 | out    1 | logbook       | <ID> down <N> min, proximity sensor misaligned
+    1 | in    0 | out    1 | logbook       | <ID> down <N> min, tool magazine indexing alarm
+    1 | in    0 | out    1 | logbook       | <ID> waiting on coated parts from cure racks, <N> min lost
+    1 | in    0 | out    1 | logbook       | <ID> stopped <N> min: axis drive alarm, maint attended
+    1 | in    0 | out    1 | logbook       | <ID> stopped <N> min: test fixture clamp worn, maint attended
+    1 | in    0 | out    1 | logbook       | first-off VB-MED measured on CMM, report filed
+    1 | in    0 | out    1 | logbook       | <ID> stopped <N> min: swarf auger stalled, maint attended
+    1 | in    1 | out    0 | logbook       | <ID> new insert grade + revised feeds/speeds live on all VB programs, <ID>/<ID> closed
+    1 | in    0 | out    1 | logbook       | <ID> down <N> min, powder pump unstable
+    1 | in    0 | out    1 | logbook       | <ID> down <N> min, cure oven burner trip
+    1 | in    0 | out    1 | logbook       | <ID> stopped <N> min: powder gun clogged, maint attended
+    1 | in    0 | out    1 | logbook       | <ID> down <N> min, air leak on clamp manifold
+    1 | in    0 | out    1 | logbook       | <ID> stopped <N> min: press cylinder slow, maint attended
+    1 | in    0 | out    1 | wo            | new hanger jigs for PK parts
+    1 | in    0 | out    1 | wo            | regulator drifting, replaced
+    1 | in    0 | out    1 | wo            | pump motor trip, contactor replaced
+    1 | in    0 | out    1 | wo            | pulse cleaner valve stuck, replaced
+    1 | in    0 | out    1 | wo            | drive sprocket worn, replaced
+    1 | in    0 | out    1 | wo            | press fixture locating pins upgraded
+    1 | in    0 | out    1 | wo            | torque tool calibration, result pass
+    1 | in    0 | out    1 | wo            | printer head dirty, cleaned and recalibrated
+    1 | in    0 | out    1 | wo            | conveyor stopped, chain lubricated and tension set
+    1 | in    0 | out    1 | wo            | regulator drifting, replaced, follow-up booked
+    1 | in    0 | out    1 | wo            | booth filter differential high, cartridges changed, follow-up booked

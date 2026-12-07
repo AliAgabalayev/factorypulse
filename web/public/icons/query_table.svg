@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter">
+  <!-- Structured table grid (cleanly broken around inspection reticle) -->
+  <path d="M11.5 18H3V4H17.5V11.5"/>
+  <path d="M3 8.5H17.5M3 13H11.5M8.25 4V18" stroke-width="1.2"/>
+  <!-- Precision inspection lens / query reticle -->
+  <circle cx="16.5" cy="16.5" r="3.2"/>
+  <path d="M19 19L21.2 21.2"/>
+</svg>

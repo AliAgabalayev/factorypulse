@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter">
+  <!-- High business impact: 3-tier calibrated severity gauge (all 3 tiers active) -->
+  <path d="M3.5 19.5H20.5"/>
+  <rect x="5" y="13.5" width="3.5" height="6" fill="currentColor"/>
+  <rect x="10.25" y="9.5" width="3.5" height="10" fill="currentColor"/>
+  <rect x="15.5" y="4.5" width="3.5" height="15" fill="currentColor"/>
+</svg>

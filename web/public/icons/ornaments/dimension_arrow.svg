@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 20" width="160" height="20" fill="none" role="img" aria-label="Engineering dimension arrow">
+  <!-- Left & right extension (witness) lines -->
+  <line x1="6" y1="3" x2="6" y2="17" stroke="currentColor" stroke-width="1"/>
+  <line x1="154" y1="3" x2="154" y2="17" stroke="currentColor" stroke-width="1"/>
+  <!-- Dimension line with clean central datum gap -->
+  <line x1="6" y1="10" x2="64" y2="10" stroke="currentColor" stroke-width="1"/>
+  <line x1="96" y1="10" x2="154" y2="10" stroke="currentColor" stroke-width="1"/>
+  <!-- Crisp 15-degree ISO closed filled arrowheads -->
+  <path d="M6.5 10L15.5 7.4V12.6Z" fill="currentColor"/>
+  <path d="M153.5 10L144.5 7.4V12.6Z" fill="currentColor"/>
+  <!-- Subtle central calibration tick brackets -->
+  <path d="M68 8V12M92 8V12" stroke="currentColor" stroke-width="0.9" opacity="0.5"/>
+  <circle cx="80" cy="10" r="1.4" fill="currentColor" opacity="0.55"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter">
+  <!-- Precision elastomeric O-ring / PTFE valve seal gasket -->
+  <circle cx="11" cy="12" r="7.5"/>
+  <circle cx="11" cy="12" r="3.8"/>
+  <!-- Cross-section hatch ticks & lot identification tag -->
+  <path d="M11 4.5V8.2M11 15.8V19.5M3.5 12H7.2" stroke-width="1" opacity="0.65"/>
+  <path d="M16.5 7.5H21V16.5H16.5" stroke-width="1.3"/>
+  <path d="M18.5 10.5V13.5" stroke-width="1.2"/>
+</svg>

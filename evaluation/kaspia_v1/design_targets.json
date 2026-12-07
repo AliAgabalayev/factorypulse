@@ -1,0 +1,856 @@
+{
+  "dataset": "kaspia_v1",
+  "seed": 20261203,
+  "effects": "on",
+  "generator_l1_attempt": 281,
+  "generator_l1_baseline_attempt": 7,
+  "windows": {
+    "baseline": [
+      "2026-09-07",
+      "2026-11-01"
+    ],
+    "current": [
+      "2026-11-02",
+      "2026-11-29"
+    ],
+    "baseline_H1": [
+      "2026-09-07",
+      "2026-10-04"
+    ],
+    "baseline_H2": [
+      "2026-10-05",
+      "2026-11-01"
+    ],
+    "workdays": {
+      "baseline": 40,
+      "current": 18
+    },
+    "plant_holidays": [
+      "2026-11-09",
+      "2026-11-10"
+    ]
+  },
+  "onsets": {
+    "F1_mix_shift": "2026-11-03",
+    "F1_tooling": "2026-11-03",
+    "F1_tooling_shift": "S3",
+    "F2_precursor_short_stop_days": [
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-11"
+    ],
+    "F2_first_dt_cool": "2026-11-12T20:16",
+    "F2_corrective_wo_created": "2026-11-19T08:47",
+    "F3_mat_wait_days": [
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17"
+    ],
+    "F3_usual_lot_promised": "2026-11-12",
+    "F3_usual_lot_received": "2026-11-19",
+    "F3_alternate_lot_received": "2026-11-17",
+    "F4_hot_lot_first_use": "2026-11-17",
+    "F4_hot_lot_last_use": "2026-11-25",
+    "F5_m302_speed_loss": "2026-11-11"
+  },
+  "hard_targets": {
+    "note": "Integers the oracle must reproduce exactly from the CSVs. Windows are calendar ranges as in 'windows'.",
+    "l1_machine_sku_window": [
+      {
+        "machine_id": "M101",
+        "sku_id": "VB-HPX",
+        "planned_busy_min": 10736,
+        "run_min": 9810,
+        "produced_units": 808,
+        "scrap_units": 76,
+        "window": "baseline"
+      },
+      {
+        "machine_id": "M101",
+        "sku_id": "VB-MED",
+        "planned_busy_min": 16263,
+        "run_min": 14801,
+        "produced_units": 3103,
+        "scrap_units": 121,
+        "window": "baseline"
+      },
+      {
+        "machine_id": "M101",
+        "sku_id": "VB-STD",
+        "planned_busy_min": 26697,
+        "run_min": 24700,
+        "produced_units": 10261,
+        "scrap_units": 154,
+        "window": "baseline"
+      },
+      {
+        "machine_id": "M101",
+        "sku_id": "VB-HPX",
+        "planned_busy_min": 9400,
+        "run_min": 8610,
+        "produced_units": 732,
+        "scrap_units": 68,
+        "window": "current"
+      },
+      {
+        "machine_id": "M101",
+        "sku_id": "VB-MED",
+        "planned_busy_min": 5908,
+        "run_min": 5284,
+        "produced_units": 1151,
+        "scrap_units": 43,
+        "window": "current"
+      },
+      {
+        "machine_id": "M101",
+        "sku_id": "VB-STD",
+        "planned_busy_min": 8840,
+        "run_min": 8171,
+        "produced_units": 3507,
+        "scrap_units": 50,
+        "window": "current"
+      },
+      {
+        "machine_id": "M102",
+        "sku_id": "VB-HPX",
+        "planned_busy_min": 11175,
+        "run_min": 10247,
+        "produced_units": 841,
+        "scrap_units": 77,
+        "window": "baseline"
+      },
+      {
+        "machine_id": "M102",
+        "sku_id": "VB-MED",
+        "planned_busy_min": 16233,
+        "run_min": 14763,
+        "produced_units": 3078,
+        "scrap_units": 120,
+        "window": "baseline"
+      },
+      {
+        "machine_id": "M102",
+        "sku_id": "VB-STD",
+        "planned_busy_min": 26297,
+        "run_min": 23899,
+        "produced_units": 9902,
+        "scrap_units": 146,
+        "window": "baseline"
+      },
+      {
+        "machine_id": "M102",
+        "sku_id": "VB-HPX",
+        "planned_busy_min": 9200,
+        "run_min": 7268,
+        "produced_units": 619,
+        "scrap_units": 55,
+        "window": "current"
+      },
+      {
+        "machine_id": "M102",
+        "sku_id": "VB-MED",
+        "planned_busy_min": 6129,
+        "run_min": 4329,
+        "produced_units": 937,
+        "scrap_units": 35,
+        "window": "current"
+      },
+      {
+        "machine_id": "M102",
+        "sku_id": "VB-STD",
+        "planned_busy_min": 8825,
+        "run_min": 6949,
+        "produced_units": 2969,
+        "scrap_units": 41,
+        "window": "current"
+      }
+    ],
+    "l1_baseline_halves": [
+      {
+        "machine_id": "M101",
+        "sku_id": "VB-HPX",
+        "planned_busy_min": 5336,
+        "run_min": 4923,
+        "produced_units": 405,
+        "scrap_units": 38,
+        "half": "H1"
+      },
+      {
+        "machine_id": "M101",
+        "sku_id": "VB-MED",
+        "planned_busy_min": 8024,
+        "run_min": 7375,
+        "produced_units": 1545,
+        "scrap_units": 61,
+        "half": "H1"
+      },
+      {
+        "machine_id": "M101",
+        "sku_id": "VB-STD",
+        "planned_busy_min": 13497,
+        "run_min": 12395,
+        "produced_units": 5140,
+        "scrap_units": 77,
+        "half": "H1"
+      },
+      {
+        "machine_id": "M101",
+        "sku_id": "VB-HPX",
+        "planned_busy_min": 5400,
+        "run_min": 4887,
+        "produced_units": 403,
+        "scrap_units": 38,
+        "half": "H2"
+      },
+      {
+        "machine_id": "M101",
+        "sku_id": "VB-MED",
+        "planned_busy_min": 8239,
+        "run_min": 7426,
+        "produced_units": 1558,
+        "scrap_units": 60,
+        "half": "H2"
+      },
+      {
+        "machine_id": "M101",
+        "sku_id": "VB-STD",
+        "planned_busy_min": 13200,
+        "run_min": 12305,
+        "produced_units": 5121,
+        "scrap_units": 77,
+        "half": "H2"
+      },
+      {
+        "machine_id": "M102",
+        "sku_id": "VB-HPX",
+        "planned_busy_min": 5650,
+        "run_min": 5189,
+        "produced_units": 426,
+        "scrap_units": 39,
+        "half": "H1"
+      },
+      {
+        "machine_id": "M102",
+        "sku_id": "VB-MED",
+        "planned_busy_min": 7833,
+        "run_min": 7196,
+        "produced_units": 1504,
+        "scrap_units": 59,
+        "half": "H1"
+      },
+      {
+        "machine_id": "M102",
+        "sku_id": "VB-STD",
+        "planned_busy_min": 13380,
+        "run_min": 12107,
+        "produced_units": 5021,
+        "scrap_units": 74,
+        "half": "H1"
+      },
+      {
+        "machine_id": "M102",
+        "sku_id": "VB-HPX",
+        "planned_busy_min": 5525,
+        "run_min": 5058,
+        "produced_units": 415,
+        "scrap_units": 38,
+        "half": "H2"
+      },
+      {
+        "machine_id": "M102",
+        "sku_id": "VB-MED",
+        "planned_busy_min": 8400,
+        "run_min": 7567,
+        "produced_units": 1574,
+        "scrap_units": 61,
+        "half": "H2"
+      },
+      {
+        "machine_id": "M102",
+        "sku_id": "VB-STD",
+        "planned_busy_min": 12917,
+        "run_min": 11792,
+        "produced_units": 4881,
+        "scrap_units": 72,
+        "half": "H2"
+      }
+    ],
+    "f4_hot_lot_m202": {
+      "hot_lot_id": "LT-40250",
+      "by_shift": {
+        "S1": {
+          "tested_units": 242,
+          "reject_units": 24,
+          "runs": 3,
+          "operators": [
+            "OP-204",
+            "OP-208"
+          ]
+        },
+        "S2": {
+          "tested_units": 264,
+          "reject_units": 26,
+          "runs": 3,
+          "operators": [
+            "OP-205"
+          ]
+        },
+        "S3": {
+          "tested_units": 778,
+          "reject_units": 71,
+          "runs": 7,
+          "operators": [
+            "OP-206",
+            "OP-207"
+          ]
+        }
+      },
+      "total": {
+        "tested_units": 1284,
+        "reject_units": 121,
+        "runs": 13
+      },
+      "s3_share_of_hot_lot_tested_units": 0.605919,
+      "m202_current_window_by_lot": {
+        "LT-40119": {
+          "tested_units": 20,
+          "reject_units": 0,
+          "runs": 1
+        },
+        "LT-40120": {
+          "tested_units": 16,
+          "reject_units": 0,
+          "runs": 2
+        },
+        "LT-40152": {
+          "tested_units": 25,
+          "reject_units": 0,
+          "runs": 3
+        },
+        "LT-40171": {
+          "tested_units": 46,
+          "reject_units": 1,
+          "runs": 3
+        },
+        "LT-40209": {
+          "tested_units": 733,
+          "reject_units": 13,
+          "runs": 8
+        },
+        "LT-40220": {
+          "tested_units": 305,
+          "reject_units": 10,
+          "runs": 10
+        },
+        "LT-40225": {
+          "tested_units": 1194,
+          "reject_units": 29,
+          "runs": 14
+        },
+        "LT-40229": {
+          "tested_units": 377,
+          "reject_units": 7,
+          "runs": 10
+        },
+        "LT-40250": {
+          "tested_units": 1284,
+          "reject_units": 121,
+          "runs": 13
+        },
+        "LT-40253": {
+          "tested_units": 1276,
+          "reject_units": 18,
+          "runs": 13
+        }
+      },
+      "hot_lot_first_use": "2026-11-17",
+      "hot_lot_last_use": "2026-11-25"
+    }
+  },
+  "derived_from_targets": {
+    "l1_units_per_run_hour": {
+      "baseline": 17.100183,
+      "current": 14.64874,
+      "relative_change": -0.143358
+    },
+    "l1_scrap_rate": {
+      "baseline": 0.024792,
+      "current": 0.02945,
+      "change_pp": 0.465842,
+      "two_proportion_z": 2.5043
+    },
+    "l1_oee": {
+      "baseline": 0.730403,
+      "current": 0.685065,
+      "change_pp": -4.533808
+    },
+    "l1_oee_lmdi_pp": {
+      "A": -5.948192,
+      "P": 2.270822,
+      "Q": -0.856438
+    },
+    "availability": {
+      "M101": {
+        "baseline": 0.918337,
+        "current": 0.91374
+      },
+      "M102": {
+        "baseline": 0.910697,
+        "current": 0.767823
+      }
+    },
+    "machine_oee": {
+      "M101": {
+        "baseline": 0.734915,
+        "current": 0.744824
+      },
+      "M102": {
+        "baseline": 0.725891,
+        "current": 0.625321
+      }
+    },
+    "l1_sku_units_per_run_hour_relative_change": {
+      "VB-STD": 0.032351,
+      "VB-MED": 0.038905,
+      "VB-HPX": 0.034915
+    },
+    "l1_sku_scrap_rate_change_pp": {
+      "VB-STD": -0.082685,
+      "VB-MED": -0.163413,
+      "VB-HPX": -0.173983
+    },
+    "l1_sku_good_per_planned_hour_relative_change": {
+      "VB-STD": -0.035662,
+      "VB-MED": -0.086473,
+      "VB-HPX": -0.033023
+    },
+    "l1_run_time_share": {
+      "baseline": {
+        "VB-STD": 0.494797,
+        "VB-MED": 0.300998,
+        "VB-HPX": 0.204205
+      },
+      "current": {
+        "VB-STD": 0.372313,
+        "VB-MED": 0.236709,
+        "VB-HPX": 0.390978
+      }
+    },
+    "kitagawa": {
+      "uph": {
+        "rate": 0.531613,
+        "mix": -2.983056,
+        "mix_centred": {
+          "VB-STD": -1.153963,
+          "VB-MED": 0.198403,
+          "VB-HPX": -2.027496
+        },
+        "residual": 0.0
+      },
+      "scrap": {
+        "rate": -0.00109,
+        "mix": 0.005748,
+        "mix_centred": {
+          "VB-STD": 0.00085,
+          "VB-MED": -0.000113,
+          "VB-HPX": 0.005012
+        },
+        "residual": 0.0
+      }
+    },
+    "kitagawa_units": {
+      "uph": "units per run hour",
+      "scrap": "fraction (multiply by 100 for pp)"
+    },
+    "l1_baseline_halves": {
+      "units_per_run_hour_relative_change": -0.003299,
+      "scrap_rate_change_pp": 0.001475
+    },
+    "l1_changeover_growth_pp_of_planned": 0.335228,
+    "l3_performance": {
+      "M301|baseline": 0.866529,
+      "M301|current": 0.869703,
+      "M301|post_onset": 0.865471,
+      "M301|pre_onset": 0.868102,
+      "M302|baseline": 0.87122,
+      "M302|current": 0.830444,
+      "M302|post_onset": 0.814264,
+      "M302|pre_onset": 0.871355
+    },
+    "l3_baseline_m302_produced_per_planned_hour_over_m301_good_per_planned_hour": 1.0119,
+    "l3_cure_rack": {
+      "opening_units": 950,
+      "capacity_units": 1500,
+      "min_end_of_shift": 513,
+      "max_end_of_shift": 956,
+      "end": 956,
+      "m302_starved_units": 0
+    },
+    "f3_sk118_on_hand_at_start_of_stoppage_shifts": {
+      "2026-11-13|S2": 53,
+      "2026-11-13|S3": 16,
+      "2026-11-16|S1": 16,
+      "2026-11-16|S2": 16,
+      "2026-11-16|S3": 16,
+      "2026-11-17|S1": 16,
+      "2026-11-17|S2": 16
+    },
+    "f4_hot_lot_shift_chi2_homogeneity_p": 0.9023,
+    "m202_current_window_relief": {
+      "shifts": 54,
+      "relief_shifts": 7,
+      "share": 0.1296,
+      "hot_lot_s3_relief": [
+        [
+          "2026-11-24",
+          "S3",
+          "OP-206"
+        ]
+      ]
+    }
+  },
+  "design_parameters": {
+    "l1_planned_run_share_baseline": {
+      "VB-STD": 0.5,
+      "VB-MED": 0.3,
+      "VB-HPX": 0.2
+    },
+    "l1_planned_run_share_from_mix_onset": {
+      "VB-STD": 0.353,
+      "VB-MED": 0.244,
+      "VB-HPX": 0.403
+    },
+    "l1_tooling_speed_factor": {
+      "VB-STD": 1.0418,
+      "VB-MED": 1.0386,
+      "VB-HPX": 1.0398
+    },
+    "l1_tooling_scrap_factor": {
+      "VB-STD": 0.925,
+      "VB-MED": 0.935,
+      "VB-HPX": 0.972
+    },
+    "ideal_cycle_min": {
+      "M101|VB-STD": 2.0,
+      "M101|VB-MED": 4.0,
+      "M101|VB-HPX": 10.0,
+      "M102|VB-STD": 2.0,
+      "M102|VB-MED": 4.0,
+      "M102|VB-HPX": 10.0,
+      "M201|AS-STD": 3.0,
+      "M201|AS-HPX": 6.0,
+      "M202|AS-STD": 3.2,
+      "M202|AS-HPX": 6.4,
+      "M301|PK-STD": 1.6,
+      "M301|PK-EXP": 1.9,
+      "M302|PK-STD": 1.61,
+      "M302|PK-EXP": 1.92
+    },
+    "base_performance": {
+      "M101|VB-STD": 0.834,
+      "M101|VB-MED": 0.842,
+      "M101|VB-HPX": 0.827,
+      "M102|VB-STD": 0.831,
+      "M102|VB-MED": 0.839,
+      "M102|VB-HPX": 0.829,
+      "M201|AS-STD": 0.862,
+      "M201|AS-HPX": 0.855,
+      "M202|AS-STD": 0.871,
+      "M202|AS-HPX": 0.866,
+      "M301|PK-STD": 0.872,
+      "M301|PK-EXP": 0.866,
+      "M302|PK-STD": 0.881,
+      "M302|PK-EXP": 0.878
+    },
+    "base_scrap_rate": {
+      "M101|VB-STD": 0.0151,
+      "M101|VB-MED": 0.0396,
+      "M101|VB-HPX": 0.0938,
+      "M102|VB-STD": 0.0148,
+      "M102|VB-MED": 0.0398,
+      "M102|VB-HPX": 0.0929,
+      "M201|AS-STD": 0.0068,
+      "M201|AS-HPX": 0.0105,
+      "M202|AS-STD": 0.0158,
+      "M202|AS-HPX": 0.0204,
+      "M301|PK-STD": 0.0098,
+      "M301|PK-EXP": 0.0127,
+      "M302|PK-STD": 0.0052,
+      "M302|PK-EXP": 0.0061
+    },
+    "f2": {
+      "availability_target": 0.767804,
+      "dt_cool_total_min": 3418,
+      "dt_cool_events": 39,
+      "shifts_with_dt_cool": 24,
+      "sub_attempt": 2,
+      "per_workday_early_late": {
+        "minutes": [
+          113.5,
+          467.333
+        ],
+        "incidents": [
+          2.833,
+          4.667
+        ]
+      }
+    },
+    "f2_dt_cool_events_realised": 41,
+    "f2_dt_cool_minutes_realised": 3418,
+    "f2_precursor_short_stop_multiplier": 2.3,
+    "f3_mat_wait_events": 11,
+    "f3_mat_wait_minutes": 899,
+    "f4_hot_lot_common_reject_rate_design": 0.094542,
+    "f5_m302_performance_factor": 0.9318,
+    "background_downtime_targets": {
+      "M101|C1": {
+        "target_min": 358,
+        "shifts": 15
+      },
+      "M101|C2": {
+        "target_min": 931,
+        "shifts": 39
+      },
+      "M101|H1": {
+        "target_min": 1407,
+        "shifts": 60
+      },
+      "M101|H2": {
+        "target_min": 1442,
+        "shifts": 60
+      },
+      "M102|C1": {
+        "target_min": 387,
+        "shifts": 15
+      },
+      "M102|C2": {
+        "target_min": 999,
+        "shifts": 39
+      },
+      "M102|H1": {
+        "target_min": 1551,
+        "shifts": 60
+      },
+      "M102|H2": {
+        "target_min": 1564,
+        "shifts": 60
+      },
+      "M201|C1": {
+        "target_min": 400,
+        "shifts": 15
+      },
+      "M201|C2": {
+        "target_min": 1049,
+        "shifts": 39
+      },
+      "M201|H1": {
+        "target_min": 1648,
+        "shifts": 60
+      },
+      "M201|H2": {
+        "target_min": 1598,
+        "shifts": 60
+      },
+      "M202|C1": {
+        "target_min": 355,
+        "shifts": 15
+      },
+      "M202|C2": {
+        "target_min": 939,
+        "shifts": 39
+      },
+      "M202|H1": {
+        "target_min": 1449,
+        "shifts": 60
+      },
+      "M202|H2": {
+        "target_min": 1451,
+        "shifts": 60
+      },
+      "M301|C1": {
+        "target_min": 385,
+        "shifts": 15
+      },
+      "M301|C2": {
+        "target_min": 1009,
+        "shifts": 39
+      },
+      "M301|H1": {
+        "target_min": 1589,
+        "shifts": 60
+      },
+      "M301|H2": {
+        "target_min": 1587,
+        "shifts": 60
+      },
+      "M302|C1": {
+        "target_min": 378,
+        "shifts": 15
+      },
+      "M302|C2": {
+        "target_min": 982,
+        "shifts": 39
+      },
+      "M302|H1": {
+        "target_min": 1489,
+        "shifts": 60
+      },
+      "M302|H2": {
+        "target_min": 1502,
+        "shifts": 60
+      }
+    },
+    "background_definition": "non-changeover, non-DT-COOL events (M302 routine waits for cured parts included), excluding the F3 MAT-WAIT events listed in entities",
+    "null_twin": {
+      "default_seed": 20261204,
+      "method": "independent forward simulation at baseline parameters, no target conditioning (G1); `--effects off --seed S` gives the null for seed S"
+    },
+    "seal_kit_by_sku": {
+      "AS-STD": "SK-118",
+      "AS-HPX": "SK-162"
+    },
+    "f3_m201_resequenced_to_as_hpx": [
+      "2026-11-13T14:00",
+      "2026-11-17T14:00"
+    ],
+    "f4_hot_lot_kitting": {
+      "day_shift_allotment_units": 526,
+      "s3_share_target": 0.625
+    },
+    "m202_buffer_end_units_by_sku_lot": {
+      "AS-HPX|LT-40220": 16,
+      "AS-HPX|LT-40229": 4,
+      "AS-STD|LT-40250": 80,
+      "AS-STD|LT-40152": 53,
+      "AS-STD|LT-40164": 127,
+      "AS-STD|LT-40181": 83,
+      "AS-STD|LT-40194": 96,
+      "AS-STD|LT-40209": 76,
+      "AS-STD|LT-40253": 36
+    }
+  },
+  "entities": {
+    "tender_customer": "CU-1046",
+    "tender_orders": [
+      {
+        "order_id": "SO-24329",
+        "sku_id": "VB-HPX",
+        "order_date": "2026-10-14",
+        "due_date": "2026-12-04",
+        "ordered_units": 520
+      },
+      {
+        "order_id": "SO-24336",
+        "sku_id": "VB-HPX",
+        "order_date": "2026-10-15",
+        "due_date": "2026-12-18",
+        "ordered_units": 470
+      },
+      {
+        "order_id": "SO-24345",
+        "sku_id": "VB-HPX",
+        "order_date": "2026-10-16",
+        "due_date": "2027-01-15",
+        "ordered_units": 560
+      }
+    ],
+    "tooling_improvement_work_orders": [
+      "WO-31367",
+      "WO-31371"
+    ],
+    "tooling_insert_lots": [
+      "LT-40221",
+      "LT-40252"
+    ],
+    "f2_corrective_work_order": "WO-31472",
+    "f2_event_ids": [
+      "EV-202124",
+      "EV-202169",
+      "EV-202198",
+      "EV-202216",
+      "EV-202229",
+      "EV-202248",
+      "EV-202269",
+      "EV-202289",
+      "EV-202299",
+      "EV-202301",
+      "EV-202379",
+      "EV-202396",
+      "EV-202401",
+      "EV-202414",
+      "EV-202426",
+      "EV-202443",
+      "EV-202476",
+      "EV-202489",
+      "EV-202493",
+      "EV-202500",
+      "EV-202502",
+      "EV-202517",
+      "EV-202526",
+      "EV-202566",
+      "EV-202571",
+      "EV-202578",
+      "EV-202580",
+      "EV-202592",
+      "EV-202595",
+      "EV-202604",
+      "EV-202618",
+      "EV-202628",
+      "EV-202641",
+      "EV-202643",
+      "EV-202654",
+      "EV-202667",
+      "EV-202670",
+      "EV-202673",
+      "EV-202685",
+      "EV-202696",
+      "EV-202701"
+    ],
+    "f3_event_ids": [
+      "EV-202164",
+      "EV-202187",
+      "EV-202193",
+      "EV-202200",
+      "EV-202202",
+      "EV-202214",
+      "EV-202243",
+      "EV-202249",
+      "EV-202254",
+      "EV-202257",
+      "EV-202282"
+    ],
+    "usual_seal_kit_supplier": "SUP-104",
+    "alternate_seal_kit_supplier": "SUP-131",
+    "usual_late_lot": "LT-40253",
+    "lot_in_use_before_shortage": "LT-40225",
+    "alternate_supplier_earlier_normal_lot": "LT-40152",
+    "background_conditional_lots": [
+      "LT-40129",
+      "LT-40169",
+      "LT-40174",
+      "LT-40181",
+      "LT-40226"
+    ],
+    "background_conditional_seal_kit_lot_used_in_baseline": "LT-40181",
+    "m202_regular_s3_operator": "OP-207",
+    "m202_calibration_decoy_work_order": [
+      "WO-31443"
+    ],
+    "m301_imperative_note_log_id": "LG-70252",
+    "null_machine": "M301",
+    "m301_current_window_pm": [
+      {
+        "date": "2026-11-24",
+        "duration_min": 193
+      }
+    ]
+  },
+  "hidden_causes": {
+    "F1": "commercial mix shift toward VB-HPX for an export tender plus a tooling and feed optimisation on L1",
+    "F2": "M102 coolant pump wear causing intermittent low coolant pressure (progressive)",
+    "F3": "late seal-kit delivery from the usual supplier",
+    "F4": "alternate-supplier seal-kit lot accepted with conditional incoming QC; supported association, not proven cause",
+    "F5": "label-web tension servo drift on M302 (not observable in the dataset)"
+  }
+}

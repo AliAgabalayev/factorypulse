@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter">
+  <!-- Vertical period divider datum (baseline vs current) -->
+  <path d="M12 3V21" stroke-dasharray="2 2" stroke-width="1.1"/>
+  <!-- Baseline period bar (left, higher) -->
+  <rect x="3.5" y="6.5" width="5.5" height="13"/>
+  <!-- Current period bar (right, shifted) -->
+  <rect x="15" y="10.5" width="5.5" height="9"/>
+  <!-- Period comparison delta arrow -->
+  <path d="M9.5 6.5H18M15.8 4.3L18 6.5L15.8 8.7" stroke-width="1.25"/>
+</svg>

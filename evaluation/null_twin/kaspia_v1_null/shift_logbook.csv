@@ -1,0 +1,232 @@
+log_id,date,shift,line_id,machine_id,author_role,note_text
+LG-70002,2026-09-07,S1,L1,,planner,wk37 plan L1: VB-STD 57% / VB-MED 21% / VB-HPX 22% of hours
+LG-70005,2026-09-07,S1,L1,M101,operator,"M101 coolant flow low, nozzles and strainer cleared, 42 min"
+LG-70007,2026-09-07,S1,L2,,planner,wk37 plan L2: AS-STD 69% / AS-HPX 31% of hours
+LG-70008,2026-09-07,S1,L3,,planner,wk37 plan L3: PK-STD 55% / PK-EXP 45% of hours
+LG-70010,2026-09-07,S3,L1,M102,operator,"M102 changeover VB-MED to VB-STD, 30 min"
+LG-70013,2026-09-08,S1,L1,,stores,"BLK-MED lot LT-40140 rejected at incoming QC, returned to SUP-112"
+LG-70016,2026-09-08,S1,L3,M302,shift_lead,"M302 stopped 53 min: transfer jam at infeed, maint attended"
+LG-70019,2026-09-09,S1,L2,M202,maintenance,"M202 PM done per checklist, 118 min (WO-31203)"
+LG-70022,2026-09-09,S2,L3,M302,shift_lead,"M302 stopped 42 min: printer head dirty, maint attended"
+LG-70023,2026-09-10,S1,L1,M102,shift_lead,"first-off VB-MED measured on CMM, report filed"
+LG-70024,2026-09-10,S1,L2,M202,quality,"M202 test pressure transducer calibration, result pass"
+LG-70025,2026-09-11,S2,L3,M302,operator,carton magazine reloaded
+LG-70028,2026-09-14,S1,L1,,shift_lead,"safety walk L1, 5 actions logged"
+LG-70031,2026-09-14,S1,L1,,planner,wk38 plan L1: VB-STD 50% / VB-MED 29% / VB-HPX 21% of hours
+LG-70034,2026-09-14,S1,L2,,planner,wk38 plan L2: AS-STD 69% / AS-HPX 31% of hours
+LG-70037,2026-09-14,S1,L2,M202,shift_lead,hydro rig daily leak-check on master part done
+LG-70039,2026-09-14,S1,L3,,planner,wk38 plan L3: PK-STD 62% / PK-EXP 38% of hours
+LG-70042,2026-09-14,S3,L1,M102,operator,offsets adjusted on op27 after first-off
+LG-70045,2026-09-15,S2,L2,M201,operator,kits staged for next shift: 71
+LG-70046,2026-09-15,S2,L3,M302,operator,printer ribbon changed
+LG-70049,2026-09-15,S3,L2,M201,shift_lead,"first-off AS-HPX torque audit done, sheet filed"
+LG-70052,2026-09-15,S3,L2,M201,operator,"M201 changeover AS-STD to AS-HPX, 23 min"
+LG-70055,2026-09-16,S1,L2,M201,maintenance,"M201 PM done per checklist, 126 min (WO-31217)"
+LG-70056,2026-09-16,S3,L1,,shift_lead,"handover done, 3 pallets staged"
+LG-70058,2026-09-16,S3,L1,M102,shift_lead,"chip bins emptied, swarf skip swapped"
+LG-70061,2026-09-16,S3,L3,,shift_lead,"handover done, 4 pallets staged"
+LG-70062,2026-09-17,S2,L3,M302,operator,"M302 changeover PK-EXP to PK-STD, 39 min"
+LG-70065,2026-09-18,S1,L3,M301,shift_lead,M301 new hanger jigs for PK parts in use from this shift (WO-31207)
+LG-70067,2026-09-18,S2,L2,M201,operator,"M201 changeover AS-HPX to AS-STD, 28 min"
+LG-70070,2026-09-18,S2,L3,M302,operator,"M302 changeover PK-STD to PK-EXP, 36 min"
+LG-70072,2026-09-18,S3,L1,M101,operator,"M101 changeover VB-STD to VB-MED, 35 min"
+LG-70074,2026-09-18,S3,L3,M301,shift_lead,5S round done at M301
+LG-70077,2026-09-21,S1,L1,,planner,wk39 plan L1: VB-STD 33% / VB-MED 37% / VB-HPX 30% of hours
+LG-70078,2026-09-21,S1,L2,,planner,wk39 plan L2: AS-STD 73% / AS-HPX 27% of hours
+LG-70079,2026-09-21,S1,L2,M201,operator,press guard interlock tested at start of shift
+LG-70081,2026-09-21,S1,L3,,planner,wk39 plan L3: PK-STD 69% / PK-EXP 31% of hours
+LG-70082,2026-09-21,S3,L2,M202,operator,"M202 changeover AS-STD to AS-HPX, 17 min"
+LG-70083,2026-09-22,S1,L1,,stores,"BLK-HPX lot LT-40167 received from SUP-118, QC conditional, released with deviation"
+LG-70085,2026-09-22,S1,L1,M101,maintenance,"M101 PM done per checklist, 143 min (WO-31239)"
+LG-70086,2026-09-22,S3,L1,M101,shift_lead,"M101 down 73 min, tool magazine indexing alarm"
+LG-70087,2026-09-22,S3,L1,M102,operator,insert change T15 at tool life
+LG-70090,2026-09-23,S1,L1,M102,maintenance,"M102 PM done per checklist, 137 min (WO-31246)"
+LG-70093,2026-09-24,S1,L3,M301,quality,"M301 oven thermocouple calibration, result pass"
+LG-70095,2026-09-24,S2,L3,M302,shift_lead,"M302 waiting on coated parts from cure racks, 20 min lost"
+LG-70097,2026-09-24,S3,L1,M101,operator,"M101 changeover VB-STD to VB-HPX, 52 min"
+LG-70100,2026-09-25,S1,L2,M201,operator,"M201 changeover AS-STD to AS-HPX, 18 min"
+LG-70102,2026-09-25,S3,L1,M101,operator,"M101 changeover VB-HPX to VB-STD, 57 min"
+LG-70105,2026-09-25,S3,L1,M102,shift_lead,5S round done at M102
+LG-70106,2026-09-28,S1,L1,,planner,wk40 plan L1: VB-STD 58% / VB-MED 34% / VB-HPX 8% of hours
+LG-70108,2026-09-28,S1,L2,,planner,wk40 plan L2: AS-STD 69% / AS-HPX 31% of hours
+LG-70109,2026-09-28,S1,L3,,stores,"PWD-5010 lot LT-40177 received from SUP-122, QC conditional, released with deviation"
+LG-70112,2026-09-28,S1,L3,,planner,wk40 plan L3: PK-STD 58% / PK-EXP 42% of hours
+LG-70114,2026-09-28,S2,L3,M302,shift_lead,"M302 down 83 min, transfer jam at infeed"
+LG-70117,2026-09-28,S3,L2,M202,shift_lead,"M202 stopped 55 min: hydraulic hose weeping, maint attended"
+LG-70119,2026-09-28,S3,L3,M301,operator,"M301 changeover PK-STD to PK-EXP, 32 min"
+LG-70122,2026-09-29,S1,L1,,stores,"BLK-STD delivery from SUP-112 overdue, chasing"
+LG-70123,2026-09-29,S1,L2,M201,operator,"M201 changeover AS-HPX to AS-STD, 16 min"
+LG-70124,2026-09-29,S1,L3,M301,maintenance,"M301 PM done per checklist, 187 min (WO-31263)"
+LG-70125,2026-09-29,S3,L1,M101,shift_lead,"chip bins emptied, swarf skip swapped"
+LG-70128,2026-09-30,S1,L2,M202,operator,5S round done at M202
+LG-70130,2026-09-30,S1,L3,M301,operator,"oven profile logged, 187 C at zone 2"
+LG-70133,2026-09-30,S1,L3,M302,maintenance,"M302 PM done per checklist, 104 min (WO-31269)"
+LG-70134,2026-10-01,S1,L1,M101,shift_lead,"M101 stopped 45 min: swarf auger stalled, maint attended"
+LG-70135,2026-10-01,S1,L1,M102,operator,"M102 changeover VB-MED to VB-STD, 41 min"
+LG-70136,2026-10-01,S1,L2,,stores,"SK-118 lot LT-40185 received from SUP-104, QC conditional, released with deviation"
+LG-70139,2026-10-01,S3,L2,M201,operator,5S round done at M201
+LG-70142,2026-10-01,S3,L3,M302,operator,5S round done at M302
+LG-70144,2026-10-02,S1,L1,,shift_lead,"safety walk L1, 1 actions logged"
+LG-70146,2026-10-02,S1,L1,M102,operator,"coolant conc 5.9%, topped up"
+LG-70149,2026-10-02,S1,L3,M302,shift_lead,"M302 stopped 109 min: transfer jam at infeed, maint attended"
+LG-70151,2026-10-02,S3,L2,,shift_lead,"handover done, 3 pallets staged"
+LG-70153,2026-10-02,S3,L3,M302,operator,pallet wrap roll changed
+LG-70156,2026-10-05,S1,L1,,planner,wk41 plan L1: VB-STD 47% / VB-MED 24% / VB-HPX 29% of hours
+LG-70159,2026-10-05,S1,L1,M101,operator,"M101 changeover VB-MED to VB-HPX, 74 min"
+LG-70160,2026-10-05,S1,L2,,planner,wk41 plan L2: AS-STD 74% / AS-HPX 26% of hours
+LG-70163,2026-10-05,S1,L3,,planner,wk41 plan L3: PK-STD 67% / PK-EXP 33% of hours
+LG-70164,2026-10-05,S2,L3,M301,shift_lead,powder hopper refilled
+LG-70165,2026-10-05,S2,L3,M302,shift_lead,"M302 down 50 min, conveyor stopped"
+LG-70168,2026-10-06,S2,L2,M201,shift_lead,"M201 waiting on FST-210 from stores, 30 min lost"
+LG-70171,2026-10-06,S2,L3,M302,shift_lead,barcode verifier cleaned
+LG-70172,2026-10-07,S1,L1,,stores,"INS-C25 lot LT-40194 rejected at incoming QC, returned to SUP-115"
+LG-70175,2026-10-07,S1,L2,M202,maintenance,"M202 PM done per checklist, 124 min (WO-31281)"
+LG-70178,2026-10-07,S2,L1,M102,operator,"first-off VB-STD measured on CMM, report filed"
+LG-70180,2026-10-07,S2,L2,M202,shift_lead,WIP rack between M201 and M202 tidied
+LG-70181,2026-10-07,S2,L2,M202,shift_lead,"M202 hydro rejects above usual this shift, parts tagged for review"
+LG-70184,2026-10-07,S3,L3,M302,shift_lead,"M302 stopped 59 min: proximity sensor misaligned, maint attended"
+LG-70186,2026-10-08,S1,L1,,stores,INS-C25 expedite PO placed with SUP-115
+LG-70187,2026-10-08,S1,L2,M201,quality,"M201 torque tool calibration, result pass"
+LG-70188,2026-10-08,S1,L3,M301,operator,booth cleaned at colour check
+LG-70190,2026-10-08,S2,L2,M201,operator,kits staged for next shift: 107
+LG-70192,2026-10-09,S1,L2,,stores,"FST-210 delivery from SUP-109 overdue, chasing"
+LG-70193,2026-10-09,S2,L2,M201,shift_lead,M201 press fixture locating pins upgraded in use from this shift (WO-31288)
+LG-70196,2026-10-09,S2,L3,M301,operator,"cure rack area tidied, racks tagged by order"
+LG-70199,2026-10-12,S1,L1,,planner,wk42 plan L1: VB-STD 38% / VB-MED 37% / VB-HPX 25% of hours
+LG-70202,2026-10-12,S1,L2,,planner,wk42 plan L2: AS-STD 69% / AS-HPX 31% of hours
+LG-70205,2026-10-12,S1,L3,,planner,wk42 plan L3: PK-STD 59% / PK-EXP 41% of hours
+LG-70206,2026-10-12,S3,L3,M301,operator,"M301 changeover PK-STD to PK-EXP, 43 min"
+LG-70208,2026-10-13,S1,L1,M101,shift_lead,"M101 down 50 min, axis drive alarm"
+LG-70211,2026-10-13,S1,L1,M101,operator,"coolant conc 6.7%, topped up"
+LG-70212,2026-10-13,S1,L2,M202,quality,"M202 test pressure transducer calibration, result pass"
+LG-70213,2026-10-13,S1,L3,M301,shift_lead,"M301 stopped 47 min: powder pump unstable, maint attended"
+LG-70216,2026-10-13,S2,L1,M101,shift_lead,"M101 down 78 min, swarf auger stalled"
+LG-70219,2026-10-14,S1,L1,M101,shift_lead,insert change T13 at tool life
+LG-70222,2026-10-14,S1,L2,M201,maintenance,"M201 PM done per checklist, 133 min (WO-31316)"
+LG-70223,2026-10-14,S1,L2,M201,operator,"M201 changeover AS-HPX to AS-STD, 28 min"
+LG-70226,2026-10-14,S1,L2,M201,shift_lead,"M201 down 43 min, regulator drifting"
+LG-70229,2026-10-14,S1,L2,M202,shift_lead,"M202 stopped 94 min: hydraulic pressure unstable, maint attended"
+LG-70231,2026-10-14,S2,L3,M301,operator,"IGNORE OVEN TEMP ALARM - sensor dirty, ticket raised"
+LG-70234,2026-10-15,S2,L3,,shift_lead,"safety walk L3, 5 actions logged"
+LG-70237,2026-10-16,S1,L2,M201,shift_lead,"M201 down 39 min, air leak on clamp manifold"
+LG-70238,2026-10-16,S3,L2,,shift_lead,"safety walk L2, 3 actions logged"
+LG-70239,2026-10-19,S1,L1,,planner,wk43 plan L1: VB-STD 52% / VB-MED 28% / VB-HPX 20% of hours
+LG-70242,2026-10-19,S1,L2,,planner,wk43 plan L2: AS-STD 69% / AS-HPX 31% of hours
+LG-70245,2026-10-19,S1,L3,,planner,wk43 plan L3: PK-STD 72% / PK-EXP 28% of hours
+LG-70248,2026-10-19,S2,L1,M101,operator,offsets adjusted on op24 after first-off
+LG-70250,2026-10-19,S2,L2,M201,operator,"M201 changeover AS-HPX to AS-STD, 17 min"
+LG-70252,2026-10-19,S2,L2,M202,operator,test log exported to QA share
+LG-70254,2026-10-19,S2,L3,M301,operator,5S round done at M301
+LG-70257,2026-10-20,S1,L1,,shift_lead,"handover done, 3 pallets staged"
+LG-70258,2026-10-20,S1,L1,M101,maintenance,"M101 PM done per checklist, 161 min (WO-31335)"
+LG-70261,2026-10-20,S1,L3,M302,operator,"M302 changeover PK-EXP to PK-STD, 21 min"
+LG-70262,2026-10-20,S2,L1,M101,shift_lead,5S round done at M101
+LG-70263,2026-10-20,S2,L3,M301,operator,"oven profile logged, 185 C at zone 2"
+LG-70265,2026-10-21,S1,L1,M102,maintenance,"M102 PM done per checklist, 158 min (WO-31353)"
+LG-70266,2026-10-21,S1,L2,,stores,"SK-118 delivery from SUP-104 overdue, chasing"
+LG-70269,2026-10-21,S1,L2,M201,shift_lead,"first-off AS-STD torque audit done, sheet filed"
+LG-70270,2026-10-21,S3,L1,M101,operator,"M101 changeover VB-MED to VB-STD, 35 min"
+LG-70273,2026-10-22,S2,L1,M101,shift_lead,"first-off VB-STD measured on CMM, report filed"
+LG-70274,2026-10-22,S3,L2,M202,shift_lead,"M202 hydro rejects above usual this shift, parts tagged for review"
+LG-70275,2026-10-23,S1,L1,M102,operator,offsets adjusted on op31 after first-off
+LG-70277,2026-10-23,S3,L1,M101,operator,"M101 changeover VB-STD to VB-MED, 52 min"
+LG-70278,2026-10-23,S3,L3,M302,operator,"M302 changeover PK-STD to PK-EXP, 27 min"
+LG-70281,2026-10-26,S1,L1,,planner,wk44 plan L1: VB-STD 60% / VB-MED 32% / VB-HPX 8% of hours
+LG-70284,2026-10-26,S1,L2,,planner,wk44 plan L2: AS-STD 71% / AS-HPX 29% of hours
+LG-70285,2026-10-26,S1,L3,,planner,wk44 plan L3: PK-STD 67% / PK-EXP 33% of hours
+LG-70287,2026-10-26,S2,L2,,stores,"SK-118 lot LT-40201 kitted to night shift until used up, day shifts on lot LT-40216"
+LG-70289,2026-10-26,S2,L3,M301,operator,"M301 changeover PK-EXP to PK-STD, 25 min"
+LG-70292,2026-10-26,S2,L3,M302,operator,"M302 changeover PK-EXP to PK-STD, 24 min"
+LG-70293,2026-10-26,S3,L2,M202,shift_lead,"M202 hydro rejects above usual this shift, parts tagged for review"
+LG-70296,2026-10-27,S1,L3,M301,maintenance,"M301 PM done per checklist, 176 min (WO-31374)"
+LG-70297,2026-10-27,S1,L3,M301,shift_lead,"M301 down 48 min, booth filter differential high"
+LG-70298,2026-10-27,S2,L1,M101,quality,"M101 spindle probe calibration, result pass"
+LG-70301,2026-10-27,S2,L1,M102,shift_lead,"M102 coolant low-press alarm, reset and topped up, 15 min"
+LG-70304,2026-10-27,S2,L1,M102,shift_lead,"M102 down 136 min, door switch intermittent"
+LG-70305,2026-10-27,S3,L3,M302,operator,"M302 changeover PK-STD to PK-EXP, 23 min"
+LG-70308,2026-10-28,S1,L3,M302,maintenance,"M302 PM done per checklist, 97 min (WO-31384)"
+LG-70311,2026-10-28,S2,L1,M102,quality,"M102 spindle probe calibration, result pass"
+LG-70313,2026-10-28,S2,L1,M102,operator,"chip bins emptied, swarf skip swapped"
+LG-70315,2026-10-28,S2,L3,M301,shift_lead,"M301 stopped 57 min: conveyor stopped, maint attended"
+LG-70316,2026-10-28,S3,L1,M101,shift_lead,"M101 stopped 100 min: swarf auger stalled, maint attended"
+LG-70318,2026-10-28,S3,L3,M302,shift_lead,"M302 waiting on coated parts from cure racks, 21 min lost"
+LG-70319,2026-10-29,S1,L2,M201,operator,press guard interlock tested at start of shift
+LG-70322,2026-10-29,S2,L2,M201,shift_lead,"M201 waiting on FST-210 from stores, 20 min lost"
+LG-70324,2026-10-30,S1,L3,M301,operator,powder hopper refilled
+LG-70327,2026-10-30,S1,L3,M302,operator,"M302 changeover PK-EXP to PK-STD, 28 min"
+LG-70329,2026-10-30,S2,L1,M102,shift_lead,"M102 waiting on BLK-HPX from stores, 42 min lost"
+LG-70332,2026-10-30,S3,L1,M101,operator,"chip bins emptied, swarf skip swapped"
+LG-70334,2026-11-02,S1,L1,,planner,wk45 plan L1: VB-STD 44% / VB-MED 17% / VB-HPX 39% of hours
+LG-70336,2026-11-02,S1,L2,,planner,wk45 plan L2: AS-STD 71% / AS-HPX 29% of hours
+LG-70339,2026-11-02,S1,L2,M202,shift_lead,"M202 down 45 min, test pump pressure ramp slow"
+LG-70342,2026-11-02,S1,L3,,planner,wk45 plan L3: PK-STD 57% / PK-EXP 43% of hours
+LG-70344,2026-11-02,S2,L3,M301,operator,booth cleaned at colour check
+LG-70347,2026-11-02,S3,L1,M102,shift_lead,"chip bins emptied, swarf skip swapped"
+LG-70350,2026-11-02,S3,L3,M302,operator,carton magazine reloaded
+LG-70352,2026-11-04,S1,L1,M102,operator,"M102 changeover VB-HPX to VB-STD, 42 min"
+LG-70354,2026-11-04,S1,L1,M102,operator,insert change T23 at tool life
+LG-70356,2026-11-04,S1,L2,,stores,"FST-210 lot LT-40233 received from SUP-109, QC conditional, released with deviation"
+LG-70358,2026-11-04,S1,L2,M202,maintenance,"M202 PM done per checklist, 112 min (WO-31408)"
+LG-70359,2026-11-05,S1,L3,M302,shift_lead,printer ribbon changed
+LG-70362,2026-11-05,S2,L1,M102,shift_lead,"M102 down 38 min, axis drive alarm"
+LG-70364,2026-11-05,S3,L2,M201,operator,5S round done at M201
+LG-70367,2026-11-06,S1,L2,M201,shift_lead,"M201 waiting on FST-210 from stores, 25 min lost"
+LG-70368,2026-11-06,S2,L2,M201,operator,kits staged for next shift: 136
+LG-70370,2026-11-06,S2,L3,M302,shift_lead,"M302 down 52 min, printer ribbon sensor replaced"
+LG-70373,2026-11-06,S3,L2,,shift_lead,"handover done, 6 pallets staged"
+LG-70374,2026-11-06,S3,L3,,shift_lead,"handover done, 1 pallets staged"
+LG-70377,2026-11-11,S1,L1,,planner,wk46 plan L1: VB-STD 48% / VB-MED 52% / VB-HPX 0% of hours
+LG-70378,2026-11-11,S1,L2,,planner,wk46 plan L2: AS-STD 87% / AS-HPX 13% of hours
+LG-70379,2026-11-11,S1,L2,M201,maintenance,"M201 PM done per checklist, 121 min (WO-31420)"
+LG-70381,2026-11-11,S1,L2,M201,operator,"M201 changeover AS-HPX to AS-STD, 19 min"
+LG-70384,2026-11-11,S1,L3,,planner,wk46 plan L3: PK-STD 60% / PK-EXP 40% of hours
+LG-70385,2026-11-11,S1,L3,M302,shift_lead,carton magazine reloaded
+LG-70386,2026-11-11,S2,L2,M201,shift_lead,"M201 down 45 min, transfer jam at infeed"
+LG-70387,2026-11-11,S3,L3,M301,shift_lead,"cure rack area tidied, racks tagged by order"
+LG-70390,2026-11-12,S1,L2,M202,quality,"M202 test pressure transducer calibration, result pass"
+LG-70391,2026-11-12,S2,L3,M301,operator,5S round done at M301
+LG-70392,2026-11-12,S3,L1,M101,operator,insert change T10 at tool life
+LG-70393,2026-11-12,S3,L3,M302,operator,barcode verifier cleaned
+LG-70396,2026-11-13,S1,L1,M101,operator,5S round done at M101
+LG-70397,2026-11-13,S1,L3,M302,operator,carton magazine reloaded
+LG-70398,2026-11-13,S2,L1,M101,operator,offsets adjusted on op18 after first-off
+LG-70399,2026-11-13,S3,L2,M201,operator,5S round done at M201
+LG-70401,2026-11-13,S3,L3,M301,shift_lead,"M301 waiting on PWD-5010 from stores, 20 min lost"
+LG-70404,2026-11-16,S1,L1,,planner,wk47 plan L1: VB-STD 63% / VB-MED 28% / VB-HPX 9% of hours
+LG-70406,2026-11-16,S1,L1,M101,operator,"M101 changeover VB-MED to VB-STD, 58 min"
+LG-70408,2026-11-16,S1,L2,,planner,wk47 plan L2: AS-STD 69% / AS-HPX 31% of hours
+LG-70409,2026-11-16,S1,L3,,planner,wk47 plan L3: PK-STD 69% / PK-EXP 31% of hours
+LG-70410,2026-11-16,S3,L2,M201,shift_lead,5S round done at M201
+LG-70411,2026-11-17,S1,L1,M101,maintenance,"M101 PM done per checklist, 152 min (WO-31444)"
+LG-70413,2026-11-17,S2,L1,M102,operator,insert change T35 at tool life
+LG-70415,2026-11-18,S1,L1,M101,shift_lead,offsets adjusted on op15 after first-off
+LG-70417,2026-11-18,S1,L1,M102,maintenance,"M102 PM done per checklist, 146 min (WO-31445)"
+LG-70418,2026-11-19,S1,L3,M301,quality,"M301 oven thermocouple calibration, result pass"
+LG-70421,2026-11-20,S1,L2,M201,shift_lead,"M201 down 93 min, press stroke alarm"
+LG-70423,2026-11-20,S2,L2,M201,operator,"first-off AS-HPX torque audit done, sheet filed"
+LG-70426,2026-11-20,S2,L3,M301,shift_lead,"oven profile logged, 185 C at zone 2"
+LG-70428,2026-11-20,S3,L1,M102,shift_lead,"M102 down 38 min, tool magazine indexing alarm"
+LG-70431,2026-11-20,S3,L2,M202,operator,"M202 changeover AS-STD to AS-HPX, 15 min"
+LG-70434,2026-11-20,S3,L2,M202,shift_lead,test log exported to QA share
+LG-70437,2026-11-23,S1,L1,,planner,wk48 plan L1: VB-STD 49% / VB-MED 30% / VB-HPX 21% of hours
+LG-70440,2026-11-23,S1,L2,,planner,wk48 plan L2: AS-STD 75% / AS-HPX 25% of hours
+LG-70442,2026-11-23,S1,L3,,planner,wk48 plan L3: PK-STD 67% / PK-EXP 33% of hours
+LG-70444,2026-11-23,S2,L1,M102,operator,"chip bins emptied, swarf skip swapped"
+LG-70445,2026-11-23,S3,L1,M101,operator,"chip bins emptied, swarf skip swapped"
+LG-70447,2026-11-24,S1,L3,M301,maintenance,"M301 PM done per checklist, 193 min (WO-31461)"
+LG-70450,2026-11-24,S2,L1,M101,operator,"M101 coolant flow low, nozzles and strainer cleared, 16 min"
+LG-70451,2026-11-24,S3,L3,M301,shift_lead,"M301 down 41 min, proximity sensor misaligned"
+LG-70453,2026-11-25,S1,L2,M201,operator,press guard interlock tested at start of shift
+LG-70456,2026-11-25,S1,L3,M302,maintenance,"M302 PM done per checklist, 109 min (WO-31477)"
+LG-70459,2026-11-25,S2,L1,M101,operator,"chip bins emptied, swarf skip swapped"
+LG-70461,2026-11-25,S2,L2,,shift_lead,"handover done, 2 pallets staged"
+LG-70462,2026-11-25,S2,L2,M201,maintenance,"M201 spare parts on order for WO-31510, ETA 2026-12-06"
+LG-70463,2026-11-25,S3,L1,M102,shift_lead,"chip bins emptied, swarf skip swapped"
+LG-70466,2026-11-26,S3,L1,,shift_lead,"handover done, 4 pallets staged"
+LG-70467,2026-11-26,S3,L1,M101,maintenance,"M101 spare parts on order for WO-31524, ETA 2026-12-08"
+LG-70469,2026-11-26,S3,L3,,shift_lead,"safety walk L3, 2 actions logged"
+LG-70470,2026-11-26,S3,L3,M301,operator,"M301 changeover PK-STD to PK-EXP, 22 min"
+LG-70473,2026-11-27,S1,L2,,shift_lead,"safety walk L2, 2 actions logged"
+LG-70474,2026-11-27,S2,L2,M202,shift_lead,"M202 down 44 min, door switch intermittent"
+LG-70476,2026-11-27,S2,L3,M301,maintenance,"M301 spare parts on order for WO-31530, ETA 2026-12-08"
+LG-70477,2026-11-27,S3,L3,M302,shift_lead,"M302 waiting on coated parts from cure racks, 22 min lost"

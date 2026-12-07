@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter">
+  <!-- Loading dock deck & bumper -->
+  <path d="M2.5 18.5H15.5V21"/>
+  <path d="M2.5 21H21.5" stroke-width="1.2"/>
+  <!-- Palletized valve crate -->
+  <rect x="4" y="8" width="9.5" height="8"/>
+  <path d="M4 16H13.5M5.5 16V18.5M12 16V18.5" stroke-width="1.2"/>
+  <path d="M8.75 8V16" stroke-width="1.1"/>
+  <!-- Outbound dispatch arrow -->
+  <path d="M15.5 12H21M18.2 9.2L21 12L18.2 14.8"/>
+</svg>

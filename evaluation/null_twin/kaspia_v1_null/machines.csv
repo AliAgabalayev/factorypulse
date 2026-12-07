@@ -1,0 +1,7 @@
+machine_id,line_id,line_name,machine_type,upstream_machine_id
+M101,L1,machining,cnc_centre,
+M102,L1,machining,cnc_centre,
+M201,L2,assembly and test,assembly_cell,
+M202,L2,assembly and test,hydro_test_rig,M201
+M301,L3,finishing,powder_coat_line,
+M302,L3,finishing,pack_station,M301

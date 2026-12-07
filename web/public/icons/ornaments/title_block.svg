@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 64" width="320" height="64" fill="none" role="img" aria-label="ISO engineering drawing title block">
+  <!-- Outer drafting plate border & inner hairline frame -->
+  <rect x="1" y="1" width="318" height="62" stroke="currentColor" stroke-width="1.5"/>
+  <rect x="3.5" y="3.5" width="313" height="57" stroke="currentColor" stroke-width="0.75" opacity="0.45"/>
+  <!-- ISO 7200 title block compartments -->
+  <line x1="3.5" y1="24" x2="316.5" y2="24" stroke="currentColor" stroke-width="0.9"/>
+  <line x1="3.5" y1="42" x2="210" y2="42" stroke="currentColor" stroke-width="0.75" opacity="0.55"/>
+  <line x1="210" y1="3.5" x2="210" y2="60.5" stroke="currentColor" stroke-width="0.9"/>
+  <line x1="264" y1="24" x2="264" y2="60.5" stroke="currentColor" stroke-width="0.75" opacity="0.55"/>
+  <line x1="112" y1="42" x2="112" y2="60.5" stroke="currentColor" stroke-width="0.75" opacity="0.55"/>
+  <!-- First-angle ISO projection symbol in top-right cell -->
+  <g stroke="currentColor" stroke-width="0.85" opacity="0.75">
+    <path d="M224 10.5L236 8.5V18.5L224 16.5Z"/>
+    <circle cx="248" cy="13.5" r="4.5"/>
+    <circle cx="248" cy="13.5" r="2.2"/>
+    <line x1="220" y1="13.5" x2="255" y2="13.5" stroke-dasharray="3 1.5 1 1.5" stroke-width="0.6"/>
+  </g>
+  <!-- Crisp drafting metadata text -->
+  <g fill="currentColor" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">
+    <text x="10" y="16.5" font-size="8.5" font-weight="600" letter-spacing="1.2">KASPIA PRECISION FLOW SYSTEMS</text>
+    <text x="270" y="16" font-size="7.5" letter-spacing="0.8" opacity="0.7">ISO 7200</text>
+    <text x="10" y="36" font-size="8" font-weight="600" letter-spacing="0.9">AUDIT PLATE · L1–L3 KLAPAN ZAVODU</text>
+    <text x="10" y="54" font-size="7" letter-spacing="0.7" opacity="0.7">DOC: FP-AUD-2026</text>
+    <text x="119" y="54" font-size="7" letter-spacing="0.7" opacity="0.7">DÖVR: NOY 2–29</text>
+    <text x="217" y="37" font-size="6.5" letter-spacing="0.6" opacity="0.6">MİQYAS</text>
+    <text x="217" y="53" font-size="8.5" font-weight="600">1:100</text>
+    <text x="271" y="37" font-size="6.5" letter-spacing="0.6" opacity="0.6">VƏRƏQ</text>
+    <text x="271" y="53" font-size="8.5" font-weight="600">01/01</text>
+  </g>
+</svg>

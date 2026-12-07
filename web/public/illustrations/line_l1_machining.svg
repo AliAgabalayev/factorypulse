@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200" fill="none" role="img" aria-label="L1 Mexaniki emal — M101 və M102 paralel CNC dəzgahları">
+  <!-- Archival drafting plate background & faint 20px drafting grid -->
+  <rect x="0.5" y="0.5" width="319" height="199" fill="#F6F4EF" stroke="#D3CEC4" stroke-width="1"/>
+  <g stroke="#D3CEC4" stroke-width="0.5" opacity="0.55">
+    <path d="M40 24V176M80 24V176M120 24V176M160 24V176M200 24V176M240 24V176M280 24V176"/>
+    <path d="M12 60H308M12 100H308M12 140H308"/>
+  </g>
+
+  <!-- Plate title strip -->
+  <rect x="1" y="1" width="318" height="22" fill="#E7E4DC" fill-opacity="0.55"/>
+  <line x1="1" y1="23" x2="319" y2="23" stroke="#D3CEC4" stroke-width="1"/>
+  <rect x="1" y="1" width="3.5" height="22" fill="#C93B2B"/>
+  <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">
+    <text x="12" y="15.5" fill="#181B1E" font-size="8.5" font-weight="700" letter-spacing="1">L1 · MEXANİKİ EMAL</text>
+    <text x="308" y="15.5" fill="#474E56" font-size="7.5" letter-spacing="0.8" text-anchor="end">2 × PARALEL CNC</text>
+  </g>
+
+  <!-- Floor datum line -->
+  <line x1="16" y1="158" x2="304" y2="158" stroke="#181B1E" stroke-width="1.2"/>
+
+  <!-- Incoming & outgoing material flow arrows -->
+  <g stroke="#474E56" stroke-width="1.1" stroke-linecap="square">
+    <path d="M14 110H36"/>
+    <path d="M31 107L36.5 110L31 113" fill="none"/>
+    <path d="M146 110H168" stroke-dasharray="2.5 2"/>
+    <path d="M282 110H304"/>
+    <path d="M299 107L304.5 110L299 113" fill="none"/>
+  </g>
+  <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="6.8" fill="#787F87">
+    <text x="14" y="103">XAMMAL</text>
+    <text x="304" y="103" text-anchor="end">L2 →</text>
+  </g>
+
+  <!-- MACHINE M101 (Left CNC Centre) -->
+  <g transform="translate(42, 54)">
+    <!-- Cast iron plinth -->
+    <rect x="2" y="92" width="96" height="12" fill="#2C3238" stroke="#181B1E" stroke-width="1.2"/>
+    <!-- Painted steel enclosure -->
+    <rect x="0" y="12" width="100" height="80" fill="#52606D" fill-opacity="0.14" stroke="#181B1E" stroke-width="1.35"/>
+    <!-- Top roof turret & cooling vent -->
+    <rect x="14" y="2" width="44" height="10" fill="#AEB6BE" fill-opacity="0.35" stroke="#181B1E" stroke-width="1.1"/>
+    <path d="M22 5V9M28 5V9M34 5V9M40 5V9M46 5V9" stroke="#474E56" stroke-width="0.9"/>
+    <!-- Glazed guard door window -->
+    <rect x="10" y="22" width="58" height="54" fill="#F6F4EF" stroke="#181B1E" stroke-width="1.15"/>
+    <path d="M16 28L26 22M16 40L36 22" stroke="#9AA4AE" stroke-width="0.7" opacity="0.6"/>
+    <!-- Internal spindle head, chuck & machined valve body -->
+    <rect x="33" y="22" width="12" height="14" fill="#AEB6BE" stroke="#181B1E" stroke-width="1"/>
+    <path d="M36 36H42L40.5 46H37.5Z" fill="#52606D" stroke="#181B1E" stroke-width="0.9"/>
+    <line x1="39" y1="46" x2="39" y2="54" stroke="#181B1E" stroke-width="1.1"/>
+    <!-- Worktable & flanged valve body workpiece -->
+    <rect x="20" y="66" width="38" height="6" fill="#2C3238" fill-opacity="0.8"/>
+    <path d="M30 57H48M32 54V66M46 54V66" stroke="#4A6572" stroke-width="1.4"/>
+    <rect x="34" y="56" width="10" height="10" fill="#4A6572" fill-opacity="0.3" stroke="#181B1E" stroke-width="1"/>
+    <!-- Right CNC control console -->
+    <rect x="75" y="24" width="18" height="46" fill="#E7E4DC" stroke="#181B1E" stroke-width="1"/>
+    <rect x="78" y="28" width="12" height="10" fill="#2C3238"/>
+    <path d="M78 44H90M78 48H87M78 54H83M85 54H90M78 58H83M85 58H90" stroke="#474E56" stroke-width="1"/>
+    <!-- Safety ochre trim bar -->
+    <rect x="0" y="88" width="100" height="4" fill="#C9A23F"/>
+    <!-- Leader callout -->
+    <line x1="50" y1="2" x2="50" y2="-11" stroke="#181B1E" stroke-width="0.9"/>
+    <circle cx="50" cy="2" r="1.8" fill="#181B1E"/>
+    <rect x="28" y="-23" width="44" height="13" fill="#F6F4EF" stroke="#181B1E" stroke-width="1"/>
+    <text x="50" y="-13.5" fill="#181B1E" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="8" font-weight="700" text-anchor="middle">M101</text>
+  </g>
+
+  <!-- MACHINE M102 (Right CNC Centre, highlighted with heavy VB-HPX body) -->
+  <g transform="translate(174, 54)">
+    <rect x="2" y="92" width="96" height="12" fill="#2C3238" stroke="#181B1E" stroke-width="1.2"/>
+    <rect x="0" y="12" width="100" height="80" fill="#52606D" fill-opacity="0.14" stroke="#181B1E" stroke-width="1.35"/>
+    <rect x="14" y="2" width="44" height="10" fill="#AEB6BE" fill-opacity="0.35" stroke="#181B1E" stroke-width="1.1"/>
+    <path d="M22 5V9M28 5V9M34 5V9M40 5V9M46 5V9" stroke="#474E56" stroke-width="0.9"/>
+    <!-- Glazed guard door window -->
+    <rect x="10" y="22" width="58" height="54" fill="#F6F4EF" stroke="#181B1E" stroke-width="1.15"/>
+    <path d="M16 28L26 22M16 40L36 22" stroke="#9AA4AE" stroke-width="0.7" opacity="0.6"/>
+    <!-- Internal spindle & heavy alloy VB-HPX valve forging -->
+    <rect x="33" y="22" width="12" height="14" fill="#AEB6BE" stroke="#181B1E" stroke-width="1"/>
+    <path d="M36 36H42L40.5 45H37.5Z" fill="#52606D" stroke="#181B1E" stroke-width="0.9"/>
+    <line x1="39" y1="45" x2="39" y2="51" stroke="#181B1E" stroke-width="1.1"/>
+    <rect x="20" y="66" width="38" height="6" fill="#2C3238" fill-opacity="0.8"/>
+    <!-- Heavy bronze VB-HPX workpiece -->
+    <path d="M26 52H52M28 50V66M50 50V66" stroke="#B55A2A" stroke-width="2"/>
+    <rect x="31" y="52" width="16" height="14" fill="#B55A2A" fill-opacity="0.32" stroke="#181B1E" stroke-width="1.1"/>
+    <!-- Right CNC control console -->
+    <rect x="75" y="24" width="18" height="46" fill="#E7E4DC" stroke="#181B1E" stroke-width="1"/>
+    <rect x="78" y="28" width="12" height="10" fill="#2C3238"/>
+    <path d="M78 44H90M78 48H87M78 54H83M85 54H90M78 58H83M85 58H90" stroke="#474E56" stroke-width="1"/>
+    <rect x="0" y="88" width="100" height="4" fill="#C9A23F"/>
+    <!-- Leader callout -->
+    <line x1="50" y1="2" x2="50" y2="-11" stroke="#181B1E" stroke-width="0.9"/>
+    <circle cx="50" cy="2" r="1.8" fill="#181B1E"/>
+    <rect x="28" y="-23" width="44" height="13" fill="#F6F4EF" stroke="#181B1E" stroke-width="1"/>
+    <text x="50" y="-13.5" fill="#181B1E" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="8" font-weight="700" text-anchor="middle">M102</text>
+  </g>
+
+  <!-- Bottom architectural dimension & SKU footer -->
+  <g stroke="#787F87" stroke-width="0.8">
+    <line x1="42" y1="164" x2="42" y2="176"/>
+    <line x1="274" y1="164" x2="274" y2="176"/>
+    <line x1="42" y1="170" x2="86" y2="170"/>
+    <line x1="230" y1="170" x2="274" y2="170"/>
+    <path d="M42 170L49 168V172Z" fill="#787F87"/>
+    <path d="M274 170L267 168V172Z" fill="#787F87"/>
+  </g>
+  <text x="158" y="173" fill="#474E56" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="7.2" text-anchor="middle" letter-spacing="0.4">VB-STD · VB-MED · VB-HPX</text>
+
+  <!-- SKU colour swatches bottom-right -->
+  <g font-family="'JetBrains Mono', ui-monospace, monospace" font-size="6.8" fill="#474E56">
+    <rect x="16" y="184" width="6" height="6" fill="#4A6572"/>
+    <text x="25" y="189.5">STD 2.0m</text>
+    <rect x="82" y="184" width="6" height="6" fill="#7C8A96"/>
+    <text x="91" y="189.5">MED 4.0m</text>
+    <rect x="148" y="184" width="6" height="6" fill="#B55A2A"/>
+    <text x="157" y="189.5" fill="#181B1E" font-weight="600">HPX 10.0m</text>
+    <text x="304" y="189.5" fill="#C93B2B" font-weight="700" text-anchor="end">L1: -14.7% (MİX)</text>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 116 34" width="116" height="34" fill="none" role="img" aria-label="AUDİT stamp">
+  <!-- Double-ruled technical inspection stamp frame -->
+  <rect x="1.5" y="1.5" width="113" height="31" stroke="#181B1E" stroke-width="1.6"/>
+  <rect x="4.5" y="4.5" width="107" height="25" stroke="#181B1E" stroke-width="0.8" opacity="0.55"/>
+  <!-- Left datum pip -->
+  <rect x="12" y="14.5" width="5" height="5" fill="#C93B2B"/>
+  <!-- AUDİT typography (with dotted Azerbaijani İ) -->
+  <text x="64" y="21.5" fill="#181B1E" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="2.8" text-anchor="middle">AUDİT</text>
+</svg>
